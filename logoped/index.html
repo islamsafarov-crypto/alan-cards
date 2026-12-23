@@ -236,6 +236,12 @@ body.calm .wag,body.calm .zzz,body.calm .eyes,body.calm .m-body{animation:none!i
 .tile.locked .tart{filter:grayscale(.55);opacity:.7}
 .tile.locked .tlvl{background:#37474F;color:#fff}
 #lvlup.lvlup-free #lvlupNext.holding{transform:scale(.96);opacity:.75;transition:transform 1s,opacity 1s}
+#adultCard .sheet{text-align:center}
+#adultCard .ac-h{margin:0 0 6px;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;opacity:.6}
+#adultCard h2{margin:0 0 10px;font-size:22px;line-height:1.25}
+#adultCard p{margin:0 0 16px;font-size:16px}
+#adultCard .big-btn small{display:block;font-weight:600;font-size:12px;opacity:.85;margin-top:2px}
+#adultCard .ac-no{margin-top:10px;width:100%;padding:10px;border:0;background:none;font:inherit;font-weight:700;font-size:16px;color:#456;cursor:pointer}
 #lvlupMore .um-val{margin:8px 0 0;text-align:center;font-weight:700;font-size:13px;opacity:.8}
 #buyBox .buy-h{margin:0;font-size:22px}
 #buyBox .buy-price{font-size:28px;font-weight:900;color:#1565FF}#buyBox .buy-price small{font-size:14px;font-weight:700;color:var(--muted,#5A6A78)}
@@ -245,8 +251,57 @@ body.calm .wag,body.calm .zzz,body.calm .eyes,body.calm .m-body{animation:none!i
 #buyBox .buy-tile{background:var(--tl);border-radius:14px;padding:6px 6px 8px;display:flex;flex-direction:column;align-items:center;gap:4px}
 #buyBox .buy-tile svg{width:100%;height:auto;max-height:70px}#buyBox .buy-tile b{font-size:12px;line-height:1.2;text-align:center;color:#16212B}
 #buyBox .buy-go{font-size:18px;padding:14px 18px}
+.why-wrap{position:fixed;inset:0;z-index:9999;background:rgba(22,33,43,.45);display:flex;align-items:center;justify-content:center;padding:20px}
+.why-box{background:#fff;border-radius:22px;padding:20px;max-width:420px;width:100%;display:flex;flex-direction:column;gap:8px;box-shadow:0 10px 40px rgba(0,0,0,.2)}
+.why-box h3{margin:0;font-size:22px;text-align:center}.why-box p{margin:0 0 6px;text-align:center;color:#5A6A78;font-size:14px}
+.why-opt{border:0;border-radius:14px;background:#EEF3FF;color:#16212B;font:inherit;font-weight:700;font-size:16px;padding:12px 14px;text-align:left}
+.why-skip{border:0;background:none;color:#5A6A78;font:inherit;font-size:15px;padding:8px}
 #lvlupMore .um-buy small{display:block;font-weight:600;font-size:12px;opacity:.85;margin-top:2px}
 .lvlup-free #lvlupText{font-family:var(--display);font-weight:700;font-size:clamp(24px,5vw,34px);color:#E53935;margin:4px 0 10px}
+.mv-tip{grid-column:1/-1;position:relative;display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:10px 40px 10px 14px;border-radius:20px;border:2px solid #A5D6A7;background:#fff;box-shadow:0 3px 0 #C8E6C9;font:inherit;cursor:pointer;color:#263238}
+.mv-tip .mvt-i{font-size:30px;line-height:1}.mv-tip b{display:block;font-size:12px;letter-spacing:.04em;color:#2E7D32;text-transform:uppercase}.mv-tip span{font-weight:800;font-size:16px}
+.mv-tip .mvt-x{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#90A4AE;font-size:18px}
+.mv-in{gap:10px}.mv-in .row{justify-content:flex-start;gap:10px}.mv-in h2{font-size:21px}
+.mv-note{background:#FFF8E1;border-radius:16px;padding:10px 12px;font-size:14px;color:#5d4a00;line-height:1.4}
+.mv-note summary{cursor:pointer;font-weight:800}.mv-note p{margin:8px 0 0}
+.mv-sec{background:#fff;border-radius:18px;box-shadow:0 2px 0 #dde3ee;margin:8px 0}
+.mv-sec summary{list-style:none;cursor:pointer;padding:12px 14px;font-weight:800;font-size:17px;display:flex;justify-content:space-between;align-items:center;color:#263238}
+.mv-sec summary::-webkit-details-marker{display:none}.mv-sec summary small{color:#78909C;font-weight:700}
+.mv-sec .mv-w{margin:0 14px 8px;background:#FFF3E0;border-radius:12px;padding:8px 10px;font-size:13.5px;color:#8a4b00}
+.mv-li{display:flex;width:100%;gap:10px;align-items:center;text-align:left;border:0;border-top:1px solid #eef1f5;background:none;padding:10px 14px;font:inherit;font-size:16px;color:#37474F;cursor:pointer}
+.mv-li .f{margin-left:auto;font-size:16px}
+.mv-sign{font-size:12.5px;color:#78909C;line-height:1.45;margin:10px 2px}
+.mv-card{background:#fff;border-radius:22px;padding:16px;box-shadow:0 3px 0 #dde3ee}
+.mv-card .k{font-size:12px;font-weight:800;color:#2E7D32;letter-spacing:.04em;text-transform:uppercase}
+.mv-card h3{margin:6px 0 8px;font-size:22px;color:#263238}.mv-card p{margin:0;font-size:17px;line-height:1.45;color:#37474F}
+.mv-card .mv-w{margin-top:10px;background:#FFF3E0;border-radius:14px;padding:9px 12px;font-size:14px;color:#8a4b00}
+.mv-fbh{font-weight:800;color:#455A64;margin:12px 2px 6px}
+.mv-fb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mv-fb button{background:#fff;border:2px solid #dde3ee;border-radius:16px;padding:10px 4px;font:inherit;font-weight:800;font-size:13px;color:#37474F;cursor:pointer}
+.mv-fb button i{display:block;font-style:normal;font-size:26px}.mv-fb button.on{border-color:#43A047;background:#E8F5E9}
+.mv-nav{display:flex;justify-content:space-between;margin-top:12px}.mv-nav button{border:0;background:none;font:inherit;font-weight:800;font-size:17px;color:#1565FF;cursor:pointer;padding:8px 4px}
+.hurt-btn{grid-column:1/-1;display:flex;align-items:center;gap:12px;width:100%;padding:12px 18px;border:0;border-radius:22px;background:#E53935;color:#fff;text-align:left;box-shadow:0 5px 0 #B71C1C;cursor:pointer;font:inherit;font-weight:800;font-size:20px}
+.hurt-btn .hb-i{font-size:30px;line-height:1}.hurt-btn small{display:block;font-weight:600;font-size:13px;opacity:.9}
+.hurt-in{gap:12px}
+.hurt-say{min-height:58px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 14px;border-radius:18px;background:#FFEBEE;color:#B71C1C;font-family:var(--display);font-size:26px;font-weight:800;line-height:1.15}
+.hurt-say:empty::before{content:attr(data-ph);color:#C62828;opacity:.55;font-size:18px}
+.hurt-body{display:flex;gap:12px;align-items:stretch}
+.hurt-body svg{flex:1.1;min-width:0;max-height:340px}
+.hurt-body svg *{pointer-events:none}.hurt-body svg [data-z],.hurt-body svg [data-z] *{pointer-events:all;cursor:pointer}
+.hurt-parts{flex:1;display:flex;flex-direction:column;gap:7px;justify-content:center}
+.hurt-parts button,.hurt-st button{border:3px solid #FFCDD2;background:#fff;border-radius:16px;font:inherit;font-weight:800;color:#37474F;cursor:pointer}
+.hurt-parts button{padding:8px 10px;font-size:18px;text-align:left}
+.hurt-parts button.on,.hurt-st button.on{border-color:#E53935;background:#FFEBEE;color:#B71C1C}
+.hurt-h{margin:4px 0 0;font-family:var(--display);font-size:24px}
+.hurt-st{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.hurt-st button{padding:8px 4px;font-size:14px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.hurt-st button i{font-style:normal;font-size:34px;line-height:1.1}
+.hurt-call{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hurt-call button{border:0;border-radius:20px;padding:14px 8px;font:inherit;font-weight:800;font-size:22px;color:#fff;background:#1565FF;box-shadow:0 5px 0 #0D47A1;cursor:pointer}
+.hurt-call button i{font-style:normal;font-size:30px;display:block}
+.hz-on{fill:#E53935!important;opacity:.55!important;animation:hzp .9s ease-in-out infinite alternate}
+@keyframes hzp{from{opacity:.35}to{opacity:.7}}
+@media (min-width:700px){.hurt-st{grid-template-columns:repeat(8,1fr)}}
 .lesson-btn{grid-column:1/-1;display:flex;align-items:center;gap:14px;width:100%;padding:16px 18px;border:0;border-radius:22px;background:#1565FF;color:#fff;text-align:left;box-shadow:0 5px 0 #0D47A1;cursor:pointer;font:inherit}
 .lesson-btn .lb-play{flex:0 0 auto;width:54px;height:54px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
 .lesson-btn .lb-t{display:block;font:800 21px/1.15 Rubik,sans-serif}
@@ -548,6 +603,26 @@ body{background:radial-gradient(rgba(255,255,255,.5) 2.2px, transparent 2.8px) 0
   </div>
 </div>
 
+<div class="overlay" id="adultCard" hidden><div class="sheet" id="adultCardIn"></div></div>
+
+<div class="tanks" id="move" hidden>
+  <div class="tanks-in mv-in">
+    <div class="row"><button class="ghost" id="mvBack">Назад</button><h2 id="mvTitle">Двигаемся и говорим</h2></div>
+    <div id="mvBody"></div>
+  </div>
+</div>
+
+<div class="tanks" id="hurt" hidden>
+  <div class="tanks-in hurt-in">
+    <div class="row"><h2 id="hurtTitle">Где болит?</h2><button class="ghost" id="hurtClose">Назад</button></div>
+    <div class="hurt-say" id="hurtSay" aria-live="polite"></div>
+    <div class="hurt-body"><svg id="hurtFig" viewBox="0 0 200 300" aria-hidden="true"></svg><div class="hurt-parts" id="hurtParts"></div></div>
+    <h3 class="hurt-h" id="hurtH2">Что со мной?</h3>
+    <div class="hurt-st" id="hurtSt"></div>
+    <div class="hurt-call" id="hurtCall"></div>
+  </div>
+</div>
+
 <div class="tanks" id="finds" hidden>
   <div class="tanks-in">
     <div class="row"><h2 id="findsTitle">Мои находки</h2><button class="ghost" id="findsSong" hidden>Спеть всем</button><button class="ghost" id="findsClose">Назад</button></div>
@@ -714,6 +789,7 @@ body{background:radial-gradient(rgba(255,255,255,.5) 2.2px, transparent 2.8px) 0
       <div class="row" id="clearRow"></div>
     </div>
     <details class="pbox" id="tipsBox" data-ptab="more"></details>
+    <div class="pbox" id="moveBox" data-ptab="more"></div>
     <div class="pbox" id="kidsBox" data-ptab="kid"></div>
     <div class="pbox" id="progBox" data-ptab="report"></div>
   </div>
@@ -1112,7 +1188,7 @@ const TRACKS = {
       {name:"Цвет: где красный мяч?", kind:"color"},
       {name:"Размер: где маленький танк?", kind:"size"},
       {name:"Какой? Какая? Какое?", kind:"agree"},
-      {name:"Целиком: большой зеленый танк", kind:"full"}
+      {name:"Целиком: большой зеленый танк", kind:"full"},{name:"Длинный — короткий", kind:"len"}
     ]},
   read:{title:"Читаем", c:"#5D4037", b:"#F5EEE9", sub:"Прочитай и ответь на вопрос.", chips:[["ЧИТАЙ","#5D4037"]],
     stages:"1 — текст и два ответа; 2 — текст и три ответа; 3 — текст только на слух.",
@@ -1125,7 +1201,7 @@ const TRACKS = {
       {name:"Три шага по порядку", n:3, ordered:1, preps:["na","pod","v","ryadom"], scenes:["A","B"], objs:SCENE_OBJS}]},
   mine:{title:"Я, ты, он, она", c:"#AD1457", b:"#FCE4EC", sub:"Местоимения: он/она, мой/моя/моё, его/её, я сплю — ты спишь.", chips:[["ОН","#AD1457"],["ОНА","#AD1457"]],
     stages:"1 — меньше вариантов ответа; 2 и 3 — все варианты, на 3 текст только на слух. В «Ответь голосом»: 1 — фраза написана, 2 — только «Я …», 3 — без подсказки.",
-    levels:[{name:"Он или она?", kind:"onona"},{name:"Мой, моя, моё", kind:"moy"},{name:"Его или её?", kind:"ego"},{name:"Я сплю — ты спишь — он спит", kind:"pers"},{name:"Ответь про себя: «Ты играешь?» — «Я играю»", kind:"answer"},{name:"Ответь про себя голосом", kind:"answerV"}]},
+    levels:[{name:"Он или она?", kind:"onona"},{name:"Мой, моя, моё", kind:"moy"},{name:"Его или её?", kind:"ego"},{name:"Я сплю — ты спишь — он спит", kind:"pers"},{name:"Ответь про себя: «Ты играешь?» — «Я играю»", kind:"answer"},{name:"Ответь про себя голосом", kind:"answerV"},{name:"У него есть… / у неё есть…", kind:"has"}]},
   want:{title:"Я хочу…", c:"#D81B60", b:"#FCE4EC", sub:"Целые фразы голосом: я хочу, дай, пожалуйста.", chips:[["Я ХОЧУ","#D81B60"]],
     stages:"1 — фраза написана; 2 — видно начало; 3 — без подсказки.",
     levels:[{name:"Я хочу …", kind:"hochu"},{name:"Дай, пожалуйста, …", kind:"day"},{name:"Я не хочу …, я хочу …", kind:"ne"}]},
@@ -1147,7 +1223,7 @@ const TRACKS = {
     levels:[{name:"Какой сок?", kind:"juice"},{name:"Какой суп?", kind:"soup"},{name:"Из чего он?", kind:"from"},{name:"Какой это сок или суп? (без подсказки)", kind:"name"}]},
   act:{title:"Что я делаю?", c:"#00ACC1", b:"#E0F7FA", sub:"Моет руки, читает, рисует… «Я мою руки».", chips:[["Я","#00ACC1"]],
     stages:"1 — два варианта; 2 — три; 3 — четыре (на уровне 2 — с ловушкой «Ты моешь…»).",
-    levels:[{name:"Что делает мальчик?", kind:"he"},{name:"Что ты делаешь? — Я …", kind:"me"},{name:"Найди: где он читает?", kind:"find"}]},
+    levels:[{name:"Что делает мальчик?", kind:"he"},{name:"Что ты делаешь? — Я …", kind:"me"},{name:"Найди: где он читает?", kind:"find"},{name:"Один или много: бежит — бегут", kind:"num"}]},
   opp:{title:"Наоборот", c:"#6D4C41", b:"#EFEBE9", sub:"Мокрый — сухой, тяжелый — легкий, что тяжелее?", chips:[["↔","#6D4C41"]],
     stages:"1 — два варианта; 2 — три; 3 — четыре.",
     levels:[{name:"Какой он?", kind:"what"},{name:"А этот — наоборот?", kind:"pair"},{name:"Что тяжелее? Что легче?", kind:"cmp"}]},
@@ -1192,7 +1268,7 @@ const TRACKS = {
     levels:[{name:"С образцом голоса", kind:"model"},{name:"Без образца", kind:"own"}]},
   echo:{title:"Скажи как я", c:"#AB47BC", b:"#F3E5F5", sub:"Повторение — опора: ребёнок повторяет нужную фразу от своего лица («Я хочу гулять!», «Помоги мне!»), а потом говорит её сам по картинке. Свои фразы родителя из «Моих карточек» тоже попадают сюда.", chips:[["Я ХОЧУ…","#AB47BC"]],
     stages:"При подсказке: 1 — два варианта; 2 — три; 3 — четыре.",
-    levels:[{name:"Повтори за мной", kind:"full"},{name:"Начни сам: «Я хочу…»", kind:"start"},{name:"Скажи по картинке", kind:"pic"}]},
+    levels:[{name:"Повтори за мной", kind:"full"},{name:"Начни сам: «Я хочу…»", kind:"start"},{name:"Скажи по картинке", kind:"pic"},{name:"Что сказать? Нет, подожди, помоги", kind:"sit"}]},
   chant:{title:"Повторялки", c:"#FB8C00", b:"#FFF3E0", sub:"Короткие ритмичные фразы с хлопками: «Раз, два — хлоп!», «Ту-ту, едет поезд!». Ребёнок повторяет в ритм — это хорошая разминка перед занятием.", chips:[["👏","#FB8C00"]],
     stages:"Ритм и хлопки помогают повторять даже тем, кто пока говорит мало.",
     levels:[{name:"Повторяем в ритм", kind:"chant"}]},
@@ -1246,7 +1322,7 @@ const TRACKS = {
     levels:[{name:"Что в коробке?", kind:"what"},{name:"Кто там?", kind:"who"},{name:"Где мишка?", kind:"where"},{name:"Попроси: «Дай, пожалуйста…»", kind:"give"}]},
   mood:{title:"Настроение", c:"#F4511E", b:"#FBE9E7", sub:"Радостный, грустный, злой… Почему он так себя чувствует?", chips:[["😊","#F4511E"]],
     stages:"1 — два варианта; 2 — три; 3 — четыре.",
-    levels:[{name:"Какое у него настроение?", kind:"name"},{name:"Найди: где грустный?", kind:"find"},{name:"Что случилось — какой он?", kind:"sit"},{name:"Почему он грустный? (голосом)", kind:"why"}]},
+    levels:[{name:"Какое у него настроение?", kind:"name"},{name:"Найди: где грустный?", kind:"find"},{name:"Что случилось — какой он?", kind:"sit"},{name:"Почему он грустный? (голосом)", kind:"why"},{name:"Что можно сделать?", kind:"care"}]},
   go:{title:"Поехали!", c:"#3949AB", b:"#E8EAF6", sub:"Направо и налево, быстро и медленно, кто быстрее.", chips:[["→","#3949AB"]],
     stages:"1 — два варианта; 2 — три; 3 — четыре (где можно).",
     levels:[{name:"Куда едет: направо или налево?", kind:"dir"},{name:"Быстро или медленно?", kind:"speed"},{name:"Кто едет быстрее?", kind:"race"},{name:"Вперед или назад?", kind:"back"}]},
@@ -1273,7 +1349,10 @@ Object.assign(TRACKS, {
     levels:[{name:"Слушай и найди", kind:"find"},{name:"Скажи сам", kind:"say"}]},
   tale:{title:"Сказки", c:"#7E57C2", b:"#EDE7F6", sub:"Слушаем короткую сказку по картинкам и отвечаем на вопросы: кто? что? куда? Репка, Колобок, Теремок, Курочка Ряба. Потом ребёнок рассказывает сказку сам.", chips:[["📖","#7E57C2"]],
     stages:"1 — два варианта ответа; 2–3 — три.",
-    levels:[{name:"Слушаем и отвечаем", kind:"listen"},{name:"Расскажи сам", kind:"tell"}]}
+    levels:[{name:"Слушаем и отвечаем", kind:"listen"},{name:"Расскажи сам", kind:"tell"}]},
+  chg:{title:"Что изменилось?", c:"#00897B", b:"#E0F2F1", sub:"Зрительная память и внимание: запоминаем предметы на столе, шторка закрывается — и нужно найти, что пропало, появилось или поменялось.", chips:[["👀","#00897B"]],
+    stages:"1 — три предмета; 2 — четыре; 3 — пять.",
+    levels:[{name:"Что пропало?", kind:"gone"},{name:"Что появилось?", kind:"new"},{name:"Что поменялось?", kind:"swap"}]}
 });
 const TRACK_KEYS = Object.keys(TRACKS);
 /* ================= Казахский язык (этап 1) =================
@@ -1286,8 +1365,8 @@ const isFL = () => S.lang==="kk" || S.lang==="en";
 const L3 = (ru, kk, en) => isEN() ? en : isKK() ? kk : ru;
 const KK_TRACKS={
   words:{title:"Сөздерді оқимыз", sub:"Сөзді тұтас, сурет арқылы танимыз.", levels:["Дәл осындай сөзді тап","Сурет → сөз","Сөз → сурет"]},
-  act:{title:"Мен не істеп жатырмын?", sub:"Қолын жуып жатыр, кітап оқып жатыр, сурет салып жатыр…", levels:["Бала не істеп жатыр?","Сен не істеп жатырсың? — Мен …","Тап: қайсысы кітап оқып жатыр?"]},
-  mood:{title:"Көңіл-күй", sub:"Қуанышты, мұңды, ашулы… Неге ол осындай күйде?", levels:["Оның көңіл-күйі қандай?","Тап: қайсысы мұңды?","Не болды — ол қандай?"], drop:["why"]},
+  act:{title:"Мен не істеп жатырмын?", sub:"Қолын жуып жатыр, кітап оқып жатыр, сурет салып жатыр…", levels:["Бала не істеп жатыр?","Сен не істеп жатырсың? — Мен …","Тап: қайсысы кітап оқып жатыр?"], drop:["num"]},
+  mood:{title:"Көңіл-күй", sub:"Қуанышты, мұңды, ашулы… Неге ол осындай күйде?", levels:["Оның көңіл-күйі қандай?","Тап: қайсысы мұңды?","Не болды — ол қандай?","Не істеуге болады?"], drop:["why"]},
   me:{title:"Мен туралы", sub:"Атым кім, анам мен әкем, қайда тұрамын, телефон.", levels:["Өзің туралы жауапты таңда","Ұқсас жауаптар"], drop:["voice"]},
   dng:{title:"Қауіпті — қауіпсіз", sub:"Үтік, розетка, жол, мұз, бөтен ит. Неге қауіпті? Қалай дұрыс?", levels:["Болады ма, болмайды ма?","Қауіпті ме, қауіпсіз бе?","Қай жерде қауіпті?","Неге қауіпті?","Қалай дұрыс?"]},
   seq:{title:"Ретімен", sub:"Қол жуамыз, тіс тазалаймыз, бутерброд жасаймыз. Алдымен не, содан кейін не?", levels:["3 қадам, көмекпен","4 қадам, көмекпен","4 қадам, өзім"]},
@@ -1299,7 +1378,7 @@ const KK_TRACKS={
   guess:{title:"Менде не бар? Тап!", sub:"Біреуі сурет жасырады, екіншісі сұрақ қояды. Жауап: иә не жоқ.", levels:["Сен жасырасың — иә не жоқ де","Сен табасың — сұрақ қой","Кезекпен"]},
   scene:{title:"Көріністер", sub:"Дүкен, телефон, қонақта, дәрігерде, ойын алаңында, автобуста, кафеде, сабақта, адасып қалсаң: рөлдік диалог.", levels:["Сөйлем толық, дауыспен","Тек сөйлемнің басы","Көмексіз"]},
   daytalk:{title:"Күнің қалай өтті", sub:"Бала суреттер арқылы күні туралы айтып, анасынан қайта сұрайды.", levels:["Дауыс үлгісімен","Үлгісіз"]},
-  echo:{title:"Мен сияқты айт", sub:"Бала керек фразаны өз атынан қайталайды, кейін суретке қарап өзі айтады.", levels:["Менімен бірге қайтала","Өзің баста","Суретке қарап айт"]},
+  echo:{title:"Мен сияқты айт", sub:"Бала керек фразаны өз атынан қайталайды, кейін суретке қарап өзі айтады.", levels:["Менімен бірге қайтала","Өзің баста","Суретке қарап айт","Не дейсің? Жоқ, күте тұр, көмектес"]},
   chant:{title:"Қайталамалар", sub:"Шапалақпен ырғақты қысқа фразалар — сабақ алдындағы жақсы жаттығу.", levels:["Ырғақпен қайталаймыз"]},
   likes:{title:"Жақсы көремін / көрмеймін", sub:"Бала не ұнайтынын айтады, анасынан не әкесінен сұрайды, салыстырамыз.", levels:["Дауыс үлгісімен","Үлгісіз"]},
   line:{title:"Сан сызығы", sub:"0-ден 10-ға дейінгі сандар: қай сан жасырынды, қоян қайда секіреді.", levels:["Қай сан жасырынды?","Алға секіру (+)","Артқа секіру (−)","Бәрі бірге"]},
@@ -1310,7 +1389,7 @@ const KK_TRACKS={
   grp:{title:"Топтарға бөл", sub:"Жабайы және үй жануарлары; көкөністер, жемістер мен жидектер.", levels:["Жабайы ма, үй жануары ма?","Көкөніс пе, жеміс пе?","Көкөніс, жеміс пе, жидек пе?","Бір сөзбен қалай атаймыз?"]},
   count:{title:"Бір, екі, көп", sub:"Бір доп, екі доп, көп доп.", levels:["Біреу ме, көп пе","Екі, үш, төрт","Бес, алты","Бірден алтыға дейін"], drop:["past"]},
   opp:{title:"Керісінше", sub:"Дымқыл — құрғақ, ауыр — жеңіл. Қайсысы ауыр?", levels:["Ол қандай?","Ал мынау — керісінше?","Қайсысы ауыр? Қайсысы жеңіл?"]},
-  kakoy:{title:"Қандай?", sub:"Түсі мен өлшемі: жасыл танк, үлкен доп.", levels:["Түсі: қызыл доп қайда?","Өлшемі: кішкентай танк қайда?","Толық: үлкен жасыл танк"], drop:["agree"]},
+  kakoy:{title:"Қандай?", sub:"Түсі мен өлшемі: жасыл танк, үлкен доп.", levels:["Түсі: қызыл доп қайда?","Өлшемі: кішкентай танк қайда?","Толық: үлкен жасыл танк","Ұзын — қысқа"], drop:["agree"]},
   trace:{title:"Жолдар", sub:"Саусақпен сызықтар жүргіземіз: түзу, толқын, зигзаг, ілмек, ұлу. Қолды жазуға дайындаймыз.", levels:["Түзу, толқын, шеңбер","Зигзаг, ілмек, ұлу","Лабиринттер мен серіппелер"]},
   dots:{title:"Нүктелерді қос", sub:"Нүктелерді ретімен қосамыз — сурет шығады.", levels:["Ретімен бас (10-ға дейін)","Саусақпен жүргіз (15-ке дейін)"], drop:["abc"]},
   paint:{title:"Бояу", sub:"Нағыз бояу кітабы: түсті таңдап, ішін басамыз. Кейін тапсырма бойынша: «Шатырды қызыл түске боя».", levels:["Қалағаныңша боя","Тапсырма бойынша","Екі тапсырма, құлақпен"]},
@@ -1333,7 +1412,7 @@ letters:{title:"Әріптер", sub:"Әріпті тап; сөз қай әрі�
   read:{title:"Оқимыз", sub:"Оқып, сұраққа жауап бер.", levels:["Бір сөйлем","Екі сөйлем","Үш сөйлем: содан кейін, неге"]},
   write:{title:"Әріп жазамыз", sub:"Әріптерді саусақпен жүргіземіз: сандар мен көрсеткілермен, кейін тек басы, кейін жаттан.", levels:["Нүктелер мен көрсеткілер бойынша","Тек басы","Жаттан"]},
 form:{title:"Сөз формалары", sub:"Допты берші, допқа қараймын, доппен ойнаймын.", levels:["Маған … берші (допты, кітапты)","Мен … қараймын (допқа, алмаға)","Мен … ойнаймын (доппен, текшемен)","Бәрі бірге"]},
-  mine:{title:"Мен, сен, ол", sub:"Менің алмам, сенің алмаң, оның алмасы; мен ұйықтаймын — сен ұйықтайсың.", levels:["Менің, сенің, оның","Мен ұйықтаймын — сен ұйықтайсың — ол ұйықтайды","Өзің туралы жауап бер: «Сен ойнайсың ба?» — «Мен ойнаймын»","Өзің туралы дауыспен жауап бер"], drop:["onona","ego"]},
+  mine:{title:"Мен, сен, ол", sub:"Менің алмам, сенің алмаң, оның алмасы; мен ұйықтаймын — сен ұйықтайсың.", levels:["Менің, сенің, оның","Мен ұйықтаймын — сен ұйықтайсың — ол ұйықтайды","Өзің туралы жауап бер: «Сен ойнайсың ба?» — «Мен ойнаймын»","Өзің туралы дауыспен жауап бер"], drop:["onona","ego","has"]},
   iz:{title:"Неден жасалған?", sub:"Алмадан — алма шырыны, бұршақтан — бұршақ сорпасы.", levels:["Қандай шырын?","Қандай сорпа?","Неден жасалған?","Бұл қандай шырын не сорпа? (көмексіз)"]},
   skn:{title:"Кіммен? Неде?", sub:"Қыз гүлдермен, мысық итпен, көбелек түймедақта, рыцарь айдаһардың үстінде.", levels:["Немен?","Кіммен?","Неде?","Кімнің үстінде?","Бәрі бірге"]},
   kdel:{title:"Кім не істейді?", sub:"Ілулі тұр, тықылдатады, ұшады, жүзеді, жарқырайды, шылдырлайды, жорғалайды, өседі, жанады.", levels:["Не істейді? (ілулі тұр, ұшады…)","Тап: не ілулі тұр?","Қайсысы артық?"]},
@@ -1344,13 +1423,14 @@ day:{title:"Менің күнім", sub:"Қазір не, содан кейін 
 Object.assign(KK_TRACKS, {
   blow:{title:"Үрле!", sub:"Тыныс ойыны: бала микрофонға үрлейді — шам сөнеді, бақбақ ұшады, кеме жүзеді. Анық сөйлеу үшін ұзақ, баяу дем шығару керек.", levels:["Шамды сөндір","Бақбақты үрле","Кеме"]},
   zvuk:{title:"Кім қалай дейді?", sub:"Дыбыс еліктеу: «мө-ө», «ау-ау», «би-би». Кішкентайлар мен сөйлемейтін балаларға арналған алғашқы «сөздер»: тыңдаймыз, табамыз, қайталаймыз.", levels:["Тыңда да тап","Өзің айт"]},
-  tale:{title:"Ертегілер", sub:"Суреттер бойынша қысқа ертегіні тыңдап, сұрақтарға жауап береміз: кім? не? қайда? Сосын бала ертегіні өзі айтып береді.", levels:["Тыңдап, жауап береміз","Өзің айтып бер"]}
+  tale:{title:"Ертегілер", sub:"Суреттер бойынша қысқа ертегіні тыңдап, сұрақтарға жауап береміз: кім? не? қайда? Сосын бала ертегіні өзі айтып береді.", levels:["Тыңдап, жауап береміз","Өзің айтып бер"]},
+  chg:{title:"Не өзгерді?", sub:"Көру жады мен зейін: үстелдегі заттарды есте сақтаймыз, перде жабылады — не жоғалғанын, не пайда болғанын немесе не өзгергенін табамыз.", levels:["Не жоғалды?","Не пайда болды?","Не өзгерді?"]}
 });
 const KK_KEYS=Object.keys(KK_TRACKS);
 const EN_TRACKS={
   words:{title:"Read Words", sub:"Whole words, with pictures.", levels:["Find the same word","Picture → word","Word → picture"]},
-  act:{title:"What Am I Doing?", sub:"Washing hands, reading a book, drawing…", levels:["What is he (she) doing?","What are you doing? — I am …","Find: who is reading?"]},
-  mood:{title:"Feelings", sub:"Happy, sad, angry… Why do they feel that way?", levels:["How does he (she) feel?","Find: who is sad?","What happened — how does he feel?"], drop:["why"]},
+  act:{title:"What Am I Doing?", sub:"Washing hands, reading a book, drawing…", levels:["What is he (she) doing?","What are you doing? — I am …","Find: who is reading?","One or many: runs — run"]},
+  mood:{title:"Feelings", sub:"Happy, sad, angry… Why do they feel that way?", levels:["How does he (she) feel?","Find: who is sad?","What happened — how does he feel?","What can you do?"], drop:["why"]},
   need:{title:"What Do We Need?", sub:"Mopping the floor, going to school, rain outside. What do we take?", levels:["What do we take?","What don't we need?"]},
   dng:{title:"Dangerous or Safe", sub:"Iron, socket, road, ice, a strange dog. Why is it dangerous? What is the right way?", levels:["Allowed or not allowed?","Dangerous or safe?","Where is it dangerous?","Why is it dangerous?","What is the right way?"]},
   seq:{title:"In Order", sub:"Washing hands, brushing teeth, making a sandwich. What comes first, what comes next?", levels:["3 steps, with help","4 steps, with help","4 steps, on my own"]},
@@ -1361,14 +1441,14 @@ const EN_TRACKS={
   guess:{title:"Guess What I Have", sub:"One picks a secret picture, the other asks yes/no questions.", levels:["You hide it — answer yes or no","You guess — ask questions","Take turns"]},
   scene:{title:"Little Scenes", sub:"Shop, phone, Grandma, doctor, playground, bus, café, class, getting lost: role-play dialogues.", levels:["Whole line with voice","Start of the line only","No hints"]},
   daytalk:{title:"How Was Your Day", sub:"The child tells about the day with pictures and asks back.", levels:["With a voice model","Without a model"]},
-  echo:{title:"Say It Like Me", sub:"The child repeats a useful phrase from their own point of view, then says it alone from the picture.", levels:["Repeat after me","Start it yourself","Say it from the picture"]},
+  echo:{title:"Say It Like Me", sub:"The child repeats a useful phrase from their own point of view, then says it alone from the picture.", levels:["Repeat after me","Start it yourself","Say it from the picture","What do you say? No, wait, help"]},
   chant:{title:"Chants", sub:"Short rhythmic phrases with clapping — a great warm-up before a lesson.", levels:["Repeat to the beat"]},
   likes:{title:"I Like, I Don't Like", sub:"The child says what they like, asks Mom or Dad, and you compare.", levels:["With a voice model","Without a model"]},
   line:{title:"Number Line", sub:"Numbers 0 to 10: which one is hiding, where the bunny hops.", levels:["Which number is hiding?","Hops forward (+)","Hops back (−)","All together"]},
   myw:{title:"My Words", sub:"Your own cards: photos and mom’s or dad’s voice.", levels:["Listen and point","Say it yourself"]},
   plan:{title:"First → Then", sub:"A picture schedule: what now and what next.", levels:["Daily schedule"]},
   prac:{title:"Practice", sub:"Step by step while doing it: wash hands, brush teeth, cross the road, laundry, mopping, setting the table, a sandwich.", levels:["Hands, teeth, road, laundry, floor, table, sandwich"]},
-  kakoy:{title:"Which One?", sub:"Color and size: a green tank, a big ball.", levels:["Color: where is the red ball?","Size: where is the small tank?","All together: a big green tank"], drop:["agree"]},
+  kakoy:{title:"Which One?", sub:"Color and size: a green tank, a big ball.", levels:["Color: where is the red ball?","Size: where is the small tank?","All together: a big green tank","Long — short"], drop:["agree"]},
   count:{title:"One, Two, Many", sub:"One ball, two balls, many balls.", levels:["One or many","Two, three, four","Five, six","From one to six"], drop:["past"]},
   opp:{title:"Opposites", sub:"Wet — dry, heavy — light. Which is heavier?", levels:["Wet or dry?","And this one — the opposite?","Which is heavier? Which is lighter?"]},
   odd:{title:"What Doesn't Belong?", sub:"Find the odd picture and name the group.", levels:["3 pictures, different groups","4 pictures","4 pictures, similar groups (fruit and vegetables)","Odd one + one word for the group"], drop:["voice"]},
@@ -1396,7 +1476,7 @@ letters:{title:"Letters", sub:"Find the letter; what letter does the word start 
   read:{title:"Reading", sub:"Read and answer the question.", levels:["One sentence","Two sentences","Three sentences: then, why"]},
   write:{title:"Writing Letters", sub:"Trace letters with a finger: with numbers and arrows, then only the start, then from memory.", levels:["Along dots with arrows","Only the start","From memory"]},
 form:{title:"Word Forms", sub:"A or an, one or many, my toy.", levels:["Give me … (a / an)","Two … (one or many)","I'm playing with … (my)","All together"]},
-  mine:{title:"I, You, He, She", sub:"Pronouns: he or she, his or her, I sleep — he sleeps.", levels:["He or she?","His or her?","I sleep — you sleep — he sleeps","Answer about yourself: “Are you playing?” — “I am playing”","Answer about yourself out loud"], drop:["moy"]},
+  mine:{title:"I, You, He, She", sub:"Pronouns: he or she, his or her, I sleep — he sleeps.", levels:["He or she?","His or her?","I sleep — you sleep — he sleeps","Answer about yourself: “Are you playing?” — “I am playing”","Answer about yourself out loud","He has… / she has…"], drop:["moy"]},
   iz:{title:"Made From", sub:"Juice from apples is apple juice, soup from peas is pea soup.", levels:["What juice?","What soup?","What is it made from?","What juice or soup is it? (no hint)"]},
   skn:{title:"With Whom? On What?", sub:"A girl with flowers, a cat with a dog, a butterfly on a daisy, a knight on a dragon.", levels:["What do they have?","Who are they with?","What are they on?","Who are they on?","All together"]},
   kdel:{title:"What Does It Do?", sub:"Hanging, knocking, flying, swimming, shining, ringing, crawling, growing, burning.", levels:["What is it doing? (hanging, flying…)","Find: what is hanging?","Odd one out: what is not …?"]},
@@ -1407,7 +1487,8 @@ day:{title:"My Day", sub:"What now, what next, when.", levels:["What is it now?"
 Object.assign(EN_TRACKS, {
   blow:{title:"Blow!", sub:"A breathing game: the child blows into the microphone, and the candle goes out, the dandelion flies away, the boat sails. A long, smooth breath out helps clear speech.", levels:["Blow out the candle","Blow the dandelion","Little boat"]},
   zvuk:{title:"Who Says What?", sub:"Animal and object sounds: moo, woof, beep-beep. First “words” for little ones and non-speaking children: listen, find and repeat.", levels:["Listen and find","Say it yourself"]},
-  tale:{title:"Fairy Tales", sub:"Listen to a short picture story and answer questions: who? what? where? Then the child tells the story by themselves.", levels:["Listen and answer","Tell it yourself"]}
+  tale:{title:"Fairy Tales", sub:"Listen to a short picture story and answer questions: who? what? where? Then the child tells the story by themselves.", levels:["Listen and answer","Tell it yourself"]},
+  chg:{title:"What Changed?", sub:"Visual memory and attention: remember the things on the table, the curtain closes — then find what went missing, what appeared or what changed.", levels:["What's missing?","What's new?","What changed?"]}
 });
 const EN_KEYS=Object.keys(EN_TRACKS);
 const FL_KEYS = () => isEN() ? EN_KEYS : KK_KEYS;
@@ -1651,6 +1732,7 @@ function kkActTask(repeat){
 const KK_MOOD={happy:"Қуанышты",sad:"Мұңды",angry:"Ашулы",scared:"Қорқып қалған",surprised:"Таңқалған",tired:"Шаршаған",calm:"Тыныш"};
 const KK_SIT=["Баланың машинасы сынып қалды.","Балаға доп сыйлады.","Қасында ит қатты үрді.","Баланың аюын алып қойды.","Бала қорапты ашты, ал онда марғау!","Бала ұзақ жүгірді.","Балаға кәмпит берді.","Бала алманы шалшыққа түсіріп алды."];
 function kkMoodTask(repeat){
+  if((TRACKS.mood.levels[S.lvl.mood-1]||{}).kind==="care") return careTask();
   const L=TRACKS.mood.levels[S.lvl.mood-1], st=S.st.mood, kind=L.kind;
   if(!repeat || !cur || cur.kind!=="mood"){
     if(kind==="sit"){ const t=freshPick(MOOD_SITS, x=>"ms:"+x.t); cur={kind:"mood", sit:t, m:t.m}; }
@@ -1761,6 +1843,7 @@ const enActSay = (pic, G) => { const [kid,,pos]=enKid(G), x=enAct(pic,pos), me=e
     he:[`What is the ${kid} doing?`, `The ${kid} is ${x}.`, enCap(x)],
     me:["What are you doing?", `Are you ${you}? — Yes, I am ${me}!`, `About ourselves we say: I am ${me}.`, `I am ${me}`, `You are ${you}`]}; };
 function enActTask(repeat){
+  if((TRACKS.act.levels[S.lvl.act-1]||{}).kind==="num") return numTask();
   const L=TRACKS.act.levels[S.lvl.act-1], st=S.st.act, kind=L.kind;
   if(!repeat || !cur || cur.kind!=="act"){ const t=freshPick(DO_ACTS, x=>"act:"+x.pic); cur={kind:"act", t, g:moodHeroGirl(), others:shuffle(DO_ACTS.filter(x=>x!==t)).slice(0, nOpts(st,1,2,3))}; } else cur.mistake=true;
   const t=cur.t, G=!!cur.g, PIC=x=>G?x.pic.replace(/^act_/,"actg_"):x.pic, P=enActSay(t.pic,G); cur.wkey="act:"+t.pic; clearScene(); room(false);
@@ -1789,6 +1872,7 @@ const enMoodSay = (adj, G) => { const [kid,he,,He]=enKid(G);
   return {name:[`How does ${he} feel?`, `${He} is ${adj}.`], find:[`Who is ${adj}?`, `Yes, ${he} is ${adj}.`, `Look, this ${kid} is ${adj}.`],
     sit:TT=>[`${TT} How does ${he} feel?`, `${TT.replace(/[.!]$/,"")} — ${he} is ${adj}.`, `${He} is ${adj}.`]}; };
 function enMoodTask(repeat){
+  if((TRACKS.mood.levels[S.lvl.mood-1]||{}).kind==="care") return careTask();
   const L=TRACKS.mood.levels[S.lvl.mood-1], st=S.st.mood, kind=L.kind;
   if(!repeat || !cur || cur.kind!=="mood"){
     if(kind==="sit"){ const t=freshPick(MOOD_SITS, x=>"ms:"+x.t); cur={kind:"mood", sit:t, m:t.m}; }
@@ -1849,7 +1933,7 @@ function enAllPhrases(){ const o=new Set(Object.values(EN_UI)); const add=(...a)
   const parts=new Set(); o.forEach(t=>enPieces(t).forEach(v=>parts.add(v)));
   return [...parts]; }
 const mainType = (tr, L) => tr==="q" ? TRACKS.q.levels[L-1].main : tr;
-const TYPE_NAMES = {blow:"Подуй!", zvuk:"Кто как говорит?", tale:"Сказки", iz:"Из чего?", act:"Что я делаю?", opp:"Наоборот", skn:"С кем? На чём?", kdel:"Кто что делает?", dng:"Опасно — не опасно", seq:"По порядку", need:"Что нужно?", shop:"Магазин", city:"В городе", talk:"Говорю с людьми", life:"Задание в жизни", prac:"Практика", trace:"Дорожки", write:"Пишем буквы", dots:"Соедини точки", paint:"Раскраска", finish:"Дорисуй", rb:"Первые буквы", syl:"Слоги", cw:"Одно слово из двух", nel:"Нелепицы", grp:"Разложи по группам", ask:"Спроси сам", mood:"Настроение", go:"Поехали!", me:"Обо мне", words:"Читаем словами", letters:"Буквы", pred:"Предлоги", chto:"Что это?", gde:"Где?", kto:"Кто это?", delaet:"Что делает?", sent:"Предложения", kakoy:"Какой?", odd:"Что лишнее?", neuro:"Руки и ритм", listen:"Слушай и делай", mine:"Я, ты, он, она", want:"Я хочу…", why:"Почему? Зачем?", count:"Один, два, много", math:"Считаем", storyQ:"История: вопрос", form:"Формы слов", say:"Скажи сам", sayTry:"Скажи сам: попытка", storyQ:"История: вопрос", storyOrd:"История: порядок", day:"Мой день", read:"Читаем"};
+const TYPE_NAMES = {chg:"Что изменилось?", blow:"Подуй!", zvuk:"Кто как говорит?", tale:"Сказки", iz:"Из чего?", act:"Что я делаю?", opp:"Наоборот", skn:"С кем? На чём?", kdel:"Кто что делает?", dng:"Опасно — не опасно", seq:"По порядку", need:"Что нужно?", shop:"Магазин", city:"В городе", talk:"Говорю с людьми", life:"Задание в жизни", prac:"Практика", trace:"Дорожки", write:"Пишем буквы", dots:"Соедини точки", paint:"Раскраска", finish:"Дорисуй", rb:"Первые буквы", syl:"Слоги", cw:"Одно слово из двух", nel:"Нелепицы", grp:"Разложи по группам", ask:"Спроси сам", mood:"Настроение", go:"Поехали!", me:"Обо мне", words:"Читаем словами", letters:"Буквы", pred:"Предлоги", chto:"Что это?", gde:"Где?", kto:"Кто это?", delaet:"Что делает?", sent:"Предложения", kakoy:"Какой?", odd:"Что лишнее?", neuro:"Руки и ритм", listen:"Слушай и делай", mine:"Я, ты, он, она", want:"Я хочу…", why:"Почему? Зачем?", count:"Один, два, много", math:"Считаем", storyQ:"История: вопрос", form:"Формы слов", say:"Скажи сам", sayTry:"Скажи сам: попытка", storyQ:"История: вопрос", storyOrd:"История: порядок", day:"Мой день", read:"Читаем"};
 const VERBS = ["ест","спит","играет","читает","рисует","пьет","сидит","бежит","гуляет","смеется"];
 
 /* ================= state ================= */
@@ -1925,7 +2009,7 @@ function onlineClip(text){ if(mePrivate(text)) return Promise.resolve(null); con
   return p; }
 function prefetchSay(parts){ if(!useVera()) return; parts.forEach(t=>{ const tx=voiceText(t); if(!CLIPS.has(clipKey(tx))) onlineClip(tx); }); }
 /* журнал озвучки для «Проверки звука» (последние 15 событий) */
-const APP_BUILD="1.9.1";
+const APP_BUILD="1.9.8";
 const VLOG=[]; const vlog=m=>{ try{ VLOG.push(new Date().toTimeString().slice(0,8)+" "+m); if(VLOG.length>15) VLOG.shift(); }catch(e){} };
 const errTxt=e=>{ try{ return e==null?"?":(e.name||"")+" "+(e.message||e.code||e.error||JSON.stringify(e)||String(e)); }catch(x){ return String(e); } };
 /* Анонимная диагностика звука (1.5.2): никаких имён, текстов и данных ребёнка —
@@ -1933,9 +2017,11 @@ const errTxt=e=>{ try{ return e==null?"?":(e.name||"")+" "+(e.message||e.code||e
 const DIAG_URL="https://alan-tts.islam-safarov.workers.dev/diag";
 let DEV=null; try{ const D=capPlugin("Device"); if(D) D.getInfo().then(i=>{ DEV={m:String(i.model||""), os:String(i.osVersion||"")}; }).catch(()=>{}); }catch(e){}
 const DIAG_SENT=new Set();
-function diag(ev){ /* веб-версия не шлёт отметки: в админке только телефоны с приложением */ if(!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())) return; try{ if(DIAG_SENT.has(ev)) return; DIAG_SENT.add(ev); vlog("диагностика: "+ev);
+function diag(ev){ try{ if(!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())){ /* веб-версия: в админке только телефоны с приложением */ const w={pw_lock:"lock",pw_view:"buy"}[ev]; if(w) webHit(w); return; } if(DIAG_SENT.has(ev)) return; DIAG_SENT.add(ev); vlog("диагностика: "+ev);
   const day=new Date().toISOString().slice(0,10);
   /* «звук работает» — один раз на устройство за всё время, чтобы считать телефоны, а не дни */
+  /* «запустил эту версию» — один раз на устройство для каждой версии: видно, сколько обновилось */
+  if(ev==="ver"){ const vk="alan-ver-"+APP_BUILD; if(localStorage.getItem(vk)) return; localStorage.setItem(vk,day); }
   if(ev==="ok"){ if(localStorage.getItem("alan-diag-ok1")) return; localStorage.setItem("alan-diag-ok1",day); }
   const k=(ev.startsWith("pw_")?"alan-pw-":"alan-diag-")+day, n=+(localStorage.getItem(k)||0); if(n>=12) return; /* у покупки свой лимит — не вытесняет звук */ localStorage.setItem(k,String(n+1));
   setTimeout(()=>{ try{ const ua=navigator.userAgent||"", nat=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
@@ -2343,15 +2429,16 @@ const HOME_OPEN={};
 Object.assign(TILE_ART, {
   blow:()=>`<g transform="translate(70,80)"><rect x="-14" y="-10" width="28" height="56" rx="6" fill="#FFF3E0" stroke="#FFB74D" stroke-width="3"/><path d="M0 -12 C-14 -24 -8 -46 0 -56 C8 -46 14 -24 0 -12Z" fill="#FF9800"/><path d="M0 -16 C-7 -26 -4 -38 0 -44 C4 -38 7 -26 0 -16Z" fill="#FFEB3B"/></g><g transform="translate(140,70)" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M-30 -20 Q0 -34 30 -20"/><path d="M-36 2 Q0 -12 36 2"/><path d="M-30 24 Q0 10 30 24"/></g>`,
   zvuk:()=>`<g transform="translate(66,82)">${ipic("cow",96)}</g><text x="148" y="96" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="800" font-size="34" fill="#fff">му-у!</text>`,
-  tale:()=>`<g transform="translate(64,82)">${V9ART.bun(84)}</g><g transform="translate(142,82)">${ipic("fox",92)}</g>`
+  tale:()=>`<g transform="translate(64,82)">${V9ART.bun(84)}</g><g transform="translate(142,82)">${ipic("fox",92)}</g>`,
+  chg:()=>`<rect x="14" y="104" width="172" height="10" rx="5" fill="#8D6E63"/><g transform="translate(48,78)">${ipic("apple",54)}</g><g transform="translate(100,78)">${ipic("ball_red",54)}</g><g transform="translate(152,78)"><circle r="24" fill="#fff" opacity=".85"/><text y="13" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="800" font-size="38" fill="#00695C">?</text></g><path d="M10 10 H190 V40 Q150 54 100 40 Q50 54 10 40Z" fill="#E53935"/>`
 });
-Object.assign(TILE_COL, {blow:["#4FC3F7","#E1F5FE","#0277BD"], zvuk:["#FFA726","#FFE0B2","#E65100"], tale:["#9575CD","#EDE7F6","#4527A0"]});
+Object.assign(TILE_COL, {chg:["#26A69A","#B2DFDB","#00695C"], blow:["#4FC3F7","#E1F5FE","#0277BD"], zvuk:["#FFA726","#FFE0B2","#E65100"], tale:["#9575CD","#EDE7F6","#4527A0"]});
 const HOME_SECS=[
   {id:"talk", n:"🗣 Говорим", c:"#E91E63", d:"#AD1457", k:["say","echo","chant","zvuk","blow","sent","q","ask","want","why","act","mood","me","myw"]},
   {id:"dlg", n:"💬 Разговор", c:"#00ACC1", d:"#00838F", k:["swap","guess","scene","daytalk","likes"]},
   {id:"gram", n:"🧩 Слова и грамматика", c:"#7E57C2", d:"#4527A0", k:["pred","form","kakoy","count","mine","iz","opp","skn","kdel","cw"]},
   {id:"read", n:"🔤 Буквы и чтение", c:"#1E88E5", d:"#0D47A1", k:["letters","syl","rb","words","read"]},
-  {id:"think", n:"🧠 Думаем", c:"#00897B", d:"#00574B", k:["go","odd","grp","nel","listen","tale","math","line","neuro"]},
+  {id:"think", n:"🧠 Думаем", c:"#00897B", d:"#00574B", k:["go","odd","grp","nel","chg","listen","tale","math","line","neuro"]},
   {id:"draw", n:"✏️ Рисуем и пишем", c:"#8E24AA", d:"#4A148C", k:["trace","write","dots","paint","finish"]},
   {id:"self", n:"🏠 Я сам", c:"#FB8C00", d:"#E65100", k:["day","seq","need","life","prac","plan","shop","city","talk","dng"]}];
 function homeTiles(lvlShort){
@@ -2366,8 +2453,8 @@ function homeTiles(lvlShort){
 }
 function renderHome(){ refreshMascot();
   const h=$("home");
-  const lvlShort = k => isLockedGame(k) ? "🔒 "+L3("Полная версия","Толық нұсқа","Full version") : (IS_NATIVE && !S.full && TRACKS[k].levels.length>1) ? isEN() ? `Lv 1/${TRACKS[k].levels.length} 🔒` : (isKK() ? `1/${TRACKS[k].levels.length} деңг. 🔒` : `Ур. 1/${TRACKS[k].levels.length} 🔒`) : isEN() ? `Lv ${S.lvl[k]}` : isKK() ? `${S.lvl[k]}-деңг.` : `Ур. ${S.lvl[k]}`;
-  h.innerHTML = `<div class="hello"><div class="mascot" id="homeMascot" role="button" aria-label="${mascotName()}">${mascotSvg()}</div><div class="say-b">${isEN()?`Hi, ${esc(kidName())}! What shall we play?`:isKK()?`Сәлем, ${esc(kidName())}! Не ойнаймыз?`:`Привет, ${esc(kidName())}! Выбирай, во что играем.`}</div></div>` + lessonBtnHtml() + homeTiles(lvlShort)
+  const lvlShort = k => isLockedGame(k) ? "🔒 "+L3("Полная версия","Толық нұсқа","Full version") : (PAYWALL && !S.full && TRACKS[k].levels.length>1) ? isEN() ? `Lv 1/${TRACKS[k].levels.length} 🔒` : (isKK() ? `1/${TRACKS[k].levels.length} деңг. 🔒` : `Ур. 1/${TRACKS[k].levels.length} 🔒`) : isEN() ? `Lv ${S.lvl[k]}` : isKK() ? `${S.lvl[k]}-деңг.` : `Ур. ${S.lvl[k]}`;
+  h.innerHTML = `<div class="hello"><div class="mascot" id="homeMascot" role="button" aria-label="${mascotName()}">${mascotSvg()}</div><div class="say-b">${isEN()?`Hi, ${esc(kidName())}! What shall we play?`:isKK()?`Сәлем, ${esc(kidName())}! Не ойнаймыз?`:`Привет, ${esc(kidName())}! Выбирай, во что играем.`}</div></div>` + moveTipHtml() + hurtBtnHtml() + lessonBtnHtml() + homeTiles(lvlShort)
     + `<button class="tile" data-finds aria-label="Мои находки" style="--tc:#FF9F1C;--tl:#FFE29A;--td:#C66A00"><span class="tlvl">${findSet().filter(f=>S.finds[f.id]).length}${isFL()?" / ":" из "}${findSet().length}</span><svg class="tart" viewBox="0 0 200 140" aria-hidden="true">${useUnis() ? G(70,72,1,findSvg(FIND_GIRL[0],6))+G(140,86,1,findSvg(FIND_GIRL[2],5)) : G(70,72,1,findSvg(FIND_ITEMS[0],6))+G(140,86,1,findSvg(FIND_ITEMS[7],5))}${G(150,36,1,findSvg(SINGERS[4],3.4))}</svg><h2>${L3("Мои находки","Менің олжаларым","My finds")}</h2></button>`
     + (useTanks()
       ? `<button class="tile" data-tanks style="--tc:#58B947;--tl:#B8F0A0;--td:#2F7D23"><svg class="tart" viewBox="0 0 240 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${Array.from({length:4},(_,i)=>`<g transform="translate(${60+(i%2)*120},${45+Math.floor(i/2)*90})"${i>=S.medals?' opacity=".35"':""}>${i<S.medals?realTank(i).svg:tankSvg("#90A4AE")}</g>`).join("")}</svg><h2>${L3("Мои танки","Менің танктерім","My tanks")}: ${S.medals}</h2></button>`
@@ -2377,7 +2464,7 @@ function renderHome(){ refreshMascot();
   h.querySelectorAll("[data-go]").forEach(b=>{ if(isLockedGame(b.dataset.go)) b.classList.add("locked"); b.onclick=()=>launch(b.dataset.go, b); });
   h.querySelectorAll("[data-sec]").forEach(b=>b.onclick=()=>{ sfx("tap"); HOME_OPEN[b.dataset.sec]=!HOME_OPEN[b.dataset.sec]; renderHome(); });
   h.querySelector("[data-tanks]").onclick=openTanks;
-  $("lessonBtn").onclick=lessonGo;
+  $("lessonBtn").onclick=lessonGo; $("hurtBtn").onclick=openHurt; { const mt=$("mvTip"); if(mt){ mt.onclick=e=>{ if(e.target.closest(".mvt-x")){ S.mvHide=mvDay(); save(); mt.remove(); return; } const t=moveTipOfDay(0); openMove(t&&t.id); }; } }
   h.querySelector("[data-finds]").onclick=openFinds;
   $("homeMascot").onclick=()=>{ sfx("tap"); mascot("wave", null, $("homeMascot")); say(isEN() ? "Hi! What shall we play?" : isKK() ? "Сәлем! Не ойнаймыз?" : "Привет, "+kidName()+"! Выбирай, во что играем."); };
   $("gearDot").hidden = !TRACK_KEYS.some(k=>readiness(k).ready);
@@ -2432,7 +2519,7 @@ document.addEventListener("contextmenu", e=>{ if(!(e.target.closest && e.target.
 const FREE_PREF={talk:"say", dlg:"swap", gram:"pred", read:"letters", think:"odd", draw:"trace", self:"day"};
 function freeGames(){ const av=k=>TRACKS[k] && (!isFL()||FL_KEYS().includes(k));
   return HOME_SECS.map(x=>av(FREE_PREF[x.id]) ? FREE_PREF[x.id] : x.k.find(av)).filter(Boolean); }
-const isLockedGame = k => IS_NATIVE && !S.full && !freeGames().includes(k);
+const isLockedGame = k => PAYWALL && !S.full && !freeGames().includes(k);
 const LS_EXCL=["blow","tale","me","day","prac","plan","myw","swap","guess","scene","daytalk","likes"];
 const LS_SPEECH=["say","echo","q","ask","act","sent","want","mood"], LS_EASY=["odd","count","pred","grp","listen","words","need","seq"];
 function todayStr(){ const d=new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; }
@@ -2516,11 +2603,11 @@ function showArea(which){ ["answers","build","judge"].forEach(id=>$(id).hidden =
 function win(tr){ prizeTick(); run.errs[tr]=0; run.streak[tr]++; if(run.streak[tr]>=5 && S.st[tr]<3){ S.st[tr]++; run.streak[tr]=0; save(); } else if(run.streak[tr]>=5 && S.st[tr]===3 && canV4(tr) && !vsOn(tr)){ (S.vs||(S.vs={}))[tr]=true; run.streak[tr]=0; save(); } run.stars=Math.min(5,run.stars+1); renderStars(); }
 function lose(tr){ TASK_PICKS.forEach(([pid,k])=>{ const d=DECKS[pid]||(DECKS[pid]=[]); const j=d.indexOf(k); if(j>=0) d.splice(j,1); d.splice(Math.min(3,d.length),0,k); }); run.streak[tr]=0; run.errs[tr]++; if(run.errs[tr]>=2 && vsOn(tr)){ S.vs[tr]=false; run.errs[tr]=0; save(); } else if(run.errs[tr]>=2 && S.st[tr]>1){ S.st[tr]--; run.errs[tr]=0; save(); } renderProg(); }
 function neutral(tr){ run.streak[tr]=0; }
-function upsellOk(tr){ return IS_NATIVE && !S.full && readiness(tr).ready && Date.now()-((S.upsell||{})[tr]||0) > 3*864e5; }
+function upsellOk(tr){ return PAYWALL && !S.full && readiness(tr).ready && Date.now()-((S.upsell||{})[tr]||0) > 3*864e5; }
 function levelUpDue(){ if(!mode) return false; return S.full ? (S.autoLevel && readiness(mode).ready) : upsellOk(mode); }
 /* бесплатная версия: ребенок готов к уровню 2 — «Позови маму или папу» и что откроется дальше (не чаще раза в 3 дня на игру) */
 let lockedOpen=false;
-function showLocked(k){ const T=TRACKS[k]; lockedOpen=true; diag("pw_lock");
+function showLocked(k){ const T=TRACKS[k]; lockedOpen=true; diag("pw_lock"); S.lockN=(S.lockN||0)+1; save();
   $("lvlup").classList.add("lvlup-free");
   $("lvlupTitle").textContent="🔒 "+T.title;
   $("lvlupText").textContent=L3("Эта игра — в полной версии. Позови маму или папу!","Бұл ойын толық нұсқада. Анаңды не әкеңді шақыр!","This game is in the full version. Call your mom or dad!");
@@ -2716,7 +2803,7 @@ $("tanksClose").onclick=()=>{ $("tanks").hidden=true; };
 $("findsClose").onclick=()=>{ $("finds").hidden=true; renderHome(); };
 
 /* ================= common question flow ================= */
-function nextTask(repeat){ TASK_PICKS=[]; busy=false; revealed=false; { const m=$("mascot"); m.classList.remove("off","m-happy","m-oops","m-wave"); const bb=$("mBubble"); if(bb) bb.classList.remove("on"); } const fn=({pred:predTask, q:qTask, sent:sentTask, form:formTask, say:sayTask, day:dayTask, read:readTask, kakoy:kakoyTask, odd:oddTask, neuro:neuroTask, listen:listenTask, mine:mineTask, want:wantTask, why:whyTask, count:countTask, math:mathTask, words:wordsTask, letters:lettersTask, me:meTask, mood:moodTask, go:goTask, iz:izTask, act:actTask, opp:oppTask, grp:grpTask, skn:sknTask, kdel:kdelTask, dng:dngTask, seq:seqTask, need:needTask, shop:shopTask, city:cityTask, talk:talkTask, life:lifeTask, prac:pracTask, plan:planTask, myw:myTask, swap:swapTask, guess:guessTask, scene:sceneTask, daytalk:daytalkTask, likes:likesTask, line:lineTask, echo:echoTask, chant:chantTask, blow:blowTask, zvuk:zvukTask, tale:taleTask, trace:traceTask, write:writeTask, dots:dotsTask, paint:paintTask, finish:finishTask, rb:rbTask, syl:sylTask, cw:cwTask, nel:nelTask, ask:askTask, ...(isKK()?KK_TASK:isEN()?EN_TASK:{})})[mode];
+function nextTask(repeat){ TASK_PICKS=[]; busy=false; revealed=false; { const m=$("mascot"); m.classList.remove("off","m-happy","m-oops","m-wave"); const bb=$("mBubble"); if(bb) bb.classList.remove("on"); } const fn=({pred:predTask, q:qTask, sent:sentTask, form:formTask, say:sayTask, day:dayTask, read:readTask, kakoy:kakoyTask, odd:oddTask, neuro:neuroTask, listen:listenTask, mine:mineTask, want:wantTask, why:whyTask, count:countTask, math:mathTask, words:wordsTask, letters:lettersTask, me:meTask, mood:moodTask, go:goTask, iz:izTask, act:actTask, opp:oppTask, grp:grpTask, skn:sknTask, kdel:kdelTask, dng:dngTask, seq:seqTask, need:needTask, shop:shopTask, city:cityTask, talk:talkTask, life:lifeTask, prac:pracTask, plan:planTask, myw:myTask, swap:swapTask, guess:guessTask, scene:sceneTask, daytalk:daytalkTask, likes:likesTask, line:lineTask, echo:echoTask, chant:chantTask, blow:blowTask, zvuk:zvukTask, tale:taleTask, chg:chgTask, trace:traceTask, write:writeTask, dots:dotsTask, paint:paintTask, finish:finishTask, rb:rbTask, syl:sylTask, cw:cwTask, nel:nelTask, ask:askTask, ...(isKK()?KK_TASK:isEN()?EN_TASK:{})})[mode];
   if(repeat){ (cur && cur.kind==="me" && mode!=="me" ? meTask : fn)(repeat); return; }
   /* время от времени в любой игре — короткий вопрос «Обо мне» (если родитель заполнил анкету) */
   if(mode!=="me" && mode!=="neuro" && !isFL() && meEnough() && S.meFreq>0 && ++meTick>=S.meFreq){ meTick=0; meTask(false, true); return; }
@@ -3063,6 +3150,16 @@ function formTask(repeat){
 /* В iOS-приложении (Capacitor) распознавание идет через нативный плагин SFSpeechRecognizer.
    Класс ниже повторяет интерфейс веб-API SpeechRecognition, чтобы остальной код не менялся. */
 const IS_NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+/* веб-версия, открытая на iPhone/iPad: как бесплатная версия приложения — полная версия в App Store (Android и компьютер — всё открыто, пока нет Google Play) */
+const WEB_IOS = !IS_NATIVE && (/iPhone|iPad|iPod/i.test(navigator.userAgent||"") || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1));
+const PAYWALL = IS_NATIVE || WEB_IOS;
+const APPSTORE_LINK = "https://apps.apple.com/app/id6832155048";
+/* анонимный счётчик веб-версии: тип устройства и язык, без имён (open — раз в день, new — первый раз, lock — закрытая игра, buy — экран покупки, store — нажали App Store) */
+function webHit(ev){ try{ if(IS_NATIVE) return; const day=new Date().toISOString().slice(0,10);
+  if(ev==="new"){ if(localStorage.getItem("alan-web-new")) return; localStorage.setItem("alan-web-new",day); }
+  else { const k="alan-web-"+ev+"-"+day; if(localStorage.getItem(k)) return; localStorage.setItem(k,"1"); }
+  const ua=navigator.userAgent||"", d=WEB_IOS?(/iPad/i.test(ua)||!/iPhone|iPod/i.test(ua)?"ipad":"iphone"):/Android/i.test(ua)?"android":"pc";
+  fetch("https://alan-tts.islam-safarov.workers.dev/webhit",{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({ev, d, l:S.lang||"ru"})}).catch(()=>{}); }catch(e){} }
 const NATIVE_SR = IS_NATIVE ? (()=>{
   const PL = (window.Capacitor.Plugins||{}).SpeechRecognition;
   const P = window.Capacitor.registerPlugin ? window.Capacitor.registerPlugin("SpeechRecognition") : (PL && typeof PL.start==="function" ? PL : capPlugin("SpeechRecognition"));
@@ -3796,6 +3893,7 @@ function listenTask(repeat){ dragTask(repeat, "listen"); }
 
 /* ================= 11. «Я, ты, он, она» ================= */
 function mineTask(repeat){
+  if((TRACKS.mine.levels[S.lvl.mine-1]||{}).kind==="has") return hasTask();
   const L=TRACKS.mine.levels[S.lvl.mine-1], st=S.st.mine;
   if(!repeat || !cur || cur.kind!=="mine") cur={kind:"mine", seed:Math.random()};
   const k=L.kind;
@@ -4236,6 +4334,7 @@ function pickByTap(specs, rightIdx, onDone){
   });
 }
 function kakoyTask(repeat){
+  if((TRACKS.kakoy.levels[S.lvl.kakoy-1]||{}).kind==="len") return lenTask();
   const L=TRACKS.kakoy.levels[S.lvl.kakoy-1], st=S.st.kakoy;
   if(!repeat || !cur || cur.kind!=="kakoy"){
     const o=freshPick(CITEMS), col=rnd(o.colors), size=rnd(["big","small"]);
@@ -4357,6 +4456,7 @@ const DO_ACTS=[
   ["act_jump","прыгаю","прыгаешь","прыгает"],["act_bike","катаюсь на велосипеде","катаешься на велосипеде","катается на велосипеде"],["act_blocks","строю из кубиков","строишь из кубиков","строит из кубиков"]
 ].map(([pic,ya,ty,on])=>({pic,ya,ty,on}));
 function actTask(repeat){
+  if((TRACKS.act.levels[S.lvl.act-1]||{}).kind==="num") return numTask();
   const L=TRACKS.act.levels[S.lvl.act-1], st=S.st.act, kind=L.kind;
   if(!repeat || !cur || cur.kind!=="act"){ const t=freshPick(DO_ACTS, x=>"act:"+x.pic); cur={kind:"act", t, g:moodHeroGirl(), others:shuffle(DO_ACTS.filter(x=>x!==t)).slice(0, nOpts(st,1,2,3))}; } else cur.mistake=true;
   const t=cur.t, G=!!cur.g, PIC=x=>G?x.pic.replace(/^act_/,"actg_"):x.pic, HE=G?"девочка":"мальчик", He=G?"Девочка":"Мальчик", on=G?"она":"он"; cur.wkey="act:"+t.pic; clearScene(); room(false);
@@ -5198,6 +5298,7 @@ const ECW={ q:["Что ты скажешь?","Не дейсің?","What do you s
 const myPhrases = () => (typeof myCards==="function" ? myCards() : []).filter(c=>c && c.name && (/\s/.test(c.name.trim()) || /[!?]$/.test(c.name.trim())));
 function echoTask(repeat){
   const L=TRACKS.echo.levels[S.lvl.echo-1]||{kind:"full"}, st=S.st.echo, k=DLG_K();
+  if(L.kind==="sit") return echoSitTask(repeat);
   if(!repeat || !cur || cur.kind!=="echo"){
     const own=myPhrases(), pool=EC.map(x=>({x}));
     if(!isFL()) own.forEach(c=>pool.push({own:c}, {own:c}));   /* свои фразы выпадают чаще */
@@ -5216,6 +5317,30 @@ function echoTask(repeat){
   if(it.own && kind!=="pic") mySeq([{x:it.own}]);   /* образец — голосом родителя */
   cur.replay=()=>{ if(it.own && kind!=="pic") mySeq([{x:it.own}]); else say(cur.speech); };
 }
+/* 1.9.6: «Что сказать?» — отказаться, попросить подождать или помочь в жизненной ситуации */
+const ES=[ /* [картинка или эмодзи, ситуация ru/kk/en, фраза ru/kk/en]; массив = мальчик/девочка */
+  ["soup_fish","Тебе дают суп, а ты его не любишь.","Саған сорпа береді, ал сен оны жақсы көрмейсің.","They give you soup you don't like.","Нет, я не хочу.","Жоқ, мен қаламаймын.","No, I don't want it."],
+  ["toybear","У тебя забирают мишку.","Сенің аюыңды алып жатыр.","Someone takes your teddy bear.","Стоп! Это моё!","Тоқта! Бұл менікі!","Stop! That's mine!"],
+  ["book","Задание очень трудное.","Тапсырма өте қиын.","The task is too hard.","Помоги мне, пожалуйста.","Маған көмектесші, өтінемін.","Help me, please."],
+  ["🤔","Тебе сказали непонятно.","Саған түсініксіз айтты.","You didn't understand what they said.",["Я не понял. Повтори, пожалуйста.","Я не поняла. Повтори, пожалуйста."],"Түсінбедім. Қайталашы, өтінемін.","I didn't understand. Say it again, please."],
+  ["ball","Ребята играют в мяч, а ты тоже хочешь.","Балалар доп ойнап жатыр, сен де ойнағың келеді.","Kids are playing ball and you want to join.","Можно мне поиграть?","Мен де ойнасам бола ма?","Can I play too?"],
+  ["bike","Все катаются по очереди, а тебя пропустили.","Бәрі кезекпен тебеді, сені өткізіп жіберді.","Everyone takes turns, but they skipped you.","Сейчас моя очередь!","Қазір менің кезегім!","It's my turn now!"],
+  ["⏳",["Мама зовёт тебя, а ты ещё не закончил рисовать.","Мама зовёт тебя, а ты ещё не закончила рисовать."],"Анаң шақырып жатыр, ал сен әлі сурет салып болған жоқсың.","Mom is calling, but you haven't finished drawing.","Подожди, пожалуйста.","Күте тұршы, өтінемін.","Wait, please."],
+  ["✋","Тебя щекочут, а тебе неприятно.","Сені қытықтап жатыр, ал саған ұнамайды.","Someone tickles you and you don't like it.","Мне не нравится! Стоп!","Маған ұнамайды! Тоқта!","I don't like it! Stop!"]];
+const esG = v => Array.isArray(v) ? gx(v[0],v[1]) : v;
+function echoSitTask(repeat){ const st=S.st.echo, k=DLG_K();
+  if(!repeat || !cur || cur.kind!=="echo" || !cur.es){ cur={kind:"echo", es:freshPick(ES, x=>"es:"+x[0])}; }
+  const x=cur.es, sit=esG(x[1+k]), t=esG(x[4+k]);
+  cur.ty="echo"; cur.wkey="echo:sit"; cur.right=t; cur.okSay=t; cur.label=sit;
+  clearScene(); room(false);
+  $("sBack").innerHTML=`<g transform="translate(500,300)">${ecPic(x[0],320)}</g>`;
+  cur.speech=`${sit} ${ECW.q[k]}`;
+  cur.render=state=>setCard(`<span class="chip" style="background:#AB47BC">${esc(L3("ЧТО СКАЗАТЬ?","НЕ ДЕЙСІҢ?","WHAT DO YOU SAY?"))}</span><span>${esc(sit)}</span>`, state); cur.render();
+  const others=shuffle(ES.filter(y=>y!==x)).slice(0, nOpts(st,2,3,4)-1).map(y=>esG(y[4+k]));
+  voiceStage(shuffle([t,...others]), {speech:cur.speech, cls:"plain"});
+  cur.replay=()=>say(cur.speech); }
+function esPhrases(k){ const o=[], add=t=>{ o.push(t); t.split(/(?<=[.!?…])\s+/).forEach(p=>o.push(p)); };
+  ES.forEach(x=>{ [x[1+k], x[4+k]].forEach(v=>(Array.isArray(v)?v:[v]).forEach(add)); }); return o; }
 function echoPhrases(k){ const o=[ECW.q[k]]; EC.forEach(x=>{ const v=x[1+k]; (Array.isArray(v)?v:[v]).forEach(t=>o.push(t, ecPre(t,k))); }); return o; }
 
 /* ================= «Повторялки» — ритмичные фразы с хлопками ================= */
@@ -6233,6 +6358,7 @@ function enOppTask(repeat){
 /* «Which One?» — colour and size */
 const EN_COLW={red:"red",blue:"blue",green:"green",yellow:"yellow"}, EN_SIZEW={big:"big",small:"small"}, EN_CNOM={ball:"ball",tank:"tank",cube:"block",car:"car",book:"book",apple:"apple"};
 function enKakoyTask(repeat){
+  if((TRACKS.kakoy.levels[S.lvl.kakoy-1]||{}).kind==="len") return lenTask();
   const L=TRACKS.kakoy.levels[S.lvl.kakoy-1], st=S.st.kakoy;
   if(!repeat || !cur || cur.kind!=="kakoy"){ const o=freshPick(CITEMS), col=rnd(o.colors), size=rnd(["big","small"]); cur={kind:"kakoy", o, col, size, seed:Math.random()}; }
   cur.ty="kakoy"; const o=cur.o, C=COL(cur.col), Z=SIZES[cur.size], nom=EN_CNOM[o.id], cw=EN_COLW[cur.col], zw=EN_SIZEW[cur.size];
@@ -6705,6 +6831,7 @@ const MOOD_SITS=[
   {m:"sad", t:"Мальчик уронил яблоко в лужу.", tf:"Девочка уронила яблоко в лужу.", whyf:"Потому что она уронила яблоко", why:"Потому что он уронил яблоко", key:/урон|яблок/, pic:"apple"}];
 const moodById = id => MOODS.find(x=>x.id===id);
 function moodTask(repeat){
+  if((TRACKS.mood.levels[S.lvl.mood-1]||{}).kind==="care") return careTask();
   const L=TRACKS.mood.levels[S.lvl.mood-1], st=S.st.mood, kind=L.kind;
   if(!repeat || !cur || cur.kind!=="mood"){
     if(kind==="sit"||kind==="why"){ const t=freshPick(MOOD_SITS, x=>"ms:"+x.t); cur={kind:"mood", sit:t, m:t.m}; }
@@ -7078,7 +7205,7 @@ gear.addEventListener("pointerdown", e=>{ e.preventDefault(); gear.classList.add
 gear.addEventListener("keydown", e=>{ if(e.key==="Enter"||e.key===" ") openParent(); });
 /* подсказка про шестеренку: видна на главном экране, пока родитель ни разу не открыл свой раздел */
 function showGearTip(){ const old=document.querySelector(".gear-tip"); if(old) old.remove(); if(S.gearSeen || !$("backBtn").hidden) return;
-  const d=document.createElement("div"); d.className="gear-tip"; d.innerHTML=L3("Для родителей: зажмите ⚙ на 2 секунды<small>уровни, голос, фото семьи, журнал</small>","Для родителей: зажмите ⚙ на 2 секунды<small>уровни, голос, фото семьи, журнал</small>","For parents: hold ⚙ for 2 seconds<small>levels, voice, family photos, log</small>");
+  const d=document.createElement("div"); d.className="gear-tip"; d.innerHTML=L3("Для родителей: зажмите ⚙ на 2 секунды<small>уровни, голос, фото семьи, журнал</small>","Ата-аналарға: ⚙ батырмасын 2 секунд басып тұрыңыз<small>деңгейлер, дауыс, отбасы суреттері, журнал</small>","For parents: hold ⚙ for 2 seconds<small>levels, voice, family photos, log</small>");
   d.onclick=()=>d.remove(); document.querySelector("header").appendChild(d); }
 /* кнопка голоса в игре (для логопеда): долгое нажатие выключает/включает Веру, короткое — подсказка */
 const muteBtn=$("muteBtn"); let muteT=null, muteDone=false;
@@ -7090,7 +7217,24 @@ muteBtn.addEventListener("pointerdown", e=>{ e.preventDefault(); muteDone=false;
 ["pointerup","pointerleave","pointercancel"].forEach(t=>muteBtn.addEventListener(t, ev=>{ const was=muteT; clearTimeout(muteT); muteT=null; muteBtn.classList.remove("holding");
   if(t==="pointerup" && was && !muteDone) muteTip(S.sound?"Удерживайте, чтобы выключить голос":"Голос выключен. Удерживайте, чтобы включить"); }));
 new MutationObserver(()=>{ const inGame=!$("backBtn").hidden; muteBtn.hidden=!inGame; if(inGame){ renderMute(); const t=document.querySelector(".gear-tip"); if(t) t.remove(); } }).observe($("backBtn"),{attributes:true, attributeFilter:["hidden"]});
-$("parentClose").onclick=()=>{ $("parent").hidden=true; if(mode){ cur=null; nextTask(); } else renderHome(); };
+/* 1.9.4: «Почему не сейчас?» — один вопрос, если родитель открыл экран покупки и ушёл, не купив. Не чаще раза в 3 дня; ответ анонимно уходит в воронку админки. */
+function askWhyNotNow(done, force){
+  if((!buySeenAt && !force) || S.full || Date.now()-(S.whyAt||0) < 3*864e5){ done(); return; }
+  buySeenAt=0; S.whyAt=Date.now(); save();
+  const opts=[["try",L3("Хотим сначала попробовать бесплатные игры","Алдымен тегін ойындарды байқап көргіміз келеді","We want to try the free games first")],
+    ["unclear",L3("Не понял, что откроется","Не ашылатыны түсініксіз","Not sure what I'd get")],
+    ["card",L3("Нет карты в Apple ID / не получается оплатить","Apple ID-де карта жоқ / төлей алмаймын","No card in my Apple ID / can't pay")],
+    ["price",L3("Дорого","Қымбат","Too expensive")],
+    ["later",L3("Сейчас неудобно — посмотрю позже","Қазір ыңғайсыз — кейін қараймын","Not a good moment — maybe later")],
+    ["other",L3("Другое","Басқа","Something else")]];
+  const w=document.createElement("div"); w.className="why-wrap";
+  w.innerHTML=`<div class="why-box"><h3>${L3("Почему не сейчас?","Неге қазір емес?","Why not now?")}</h3><p>${L3("Один вопрос — анонимно. Это поможет сделать ALAN лучше.","Бір сұрақ — анонимді. Бұл ALAN-ды жақсартуға көмектеседі.","One quick anonymous question — it helps us make ALAN better.")}</p>${opts.map(([k,t])=>`<button class="why-opt" data-k="${k}">${esc(t)}</button>`).join("")}<button class="why-skip">${L3("Пропустить","Өткізу","Skip")}</button></div>`;
+  document.body.appendChild(w);
+  const fin=k=>{ if(k) diag("pw_why_"+k); w.remove(); done(); };
+  w.querySelectorAll(".why-opt").forEach(b=>b.onclick=()=>{ b.closest(".why-box").innerHTML=`<h3>${L3("Спасибо! 💙","Рақмет! 💙","Thank you! 💙")}</h3>`; setTimeout(()=>fin(b.dataset.k),900); });
+  w.querySelector(".why-skip").onclick=()=>fin("");
+}
+$("parentClose").onclick=()=>{ askWhyNotNow(()=>{ $("parent").hidden=true; if(mode){ cur=null; nextTask(); } else renderHome(); }); };
 function renderVoiceSel(){ const sel=$("voiceSel"), vs=ruVoices(); pickVoice();
     const DEV=CAP_AND?"телефона":"iPhone", SYS=CAP_AND?"Android":"iPhone/iPad";
     const hint=$("voiceHint"); if(hint && CAP_AND) hint.textContent="Голоса Android настраиваются в Настройках телефона: Общие настройки → Язык → Преобразование текста в речь. После изменения откройте этот раздел заново.";
@@ -7165,6 +7309,14 @@ function buyTiles(){ const ok=k=>TRACKS[k] && TILE_ART[k] && isLockedGame(k) && 
     + (rest>0?`<p class="hint-txt" style="margin:0">${L3(`…и ещё ${rest} игр`,`…және тағы ${rest} ойын`,`…and ${rest} more games`)}</p>`:""); }
 function renderBuy(){ const b=$("buyBox"); if(!b) return;
   if(S.full){ b.innerHTML=`<h3>${L3("Полная версия","Толық нұсқа","Full version")}</h3><p class="hint-txt">${L3("Открыта. Спасибо, что поддерживаете приложение!","Ашық. Қосымшаны қолдағаныңызға рақмет!","Unlocked. Thank you for supporting the app!")}</p>`; return; }
+  if(WEB_IOS){ b.innerHTML=`<h3 class="buy-h">⭐ ${L3("Полная версия ALAN","ALAN толық нұсқасы","ALAN full version")}</h3>
+    <p class="hint-txt" style="margin:0">${L3("В браузере на iPhone и iPad открыты бесплатные игры. Все игры и уровни — в приложении ALAN из App Store: разовая покупка, без подписки.","iPhone мен iPad браузерінде тегін ойындар ашық. Барлық ойын мен деңгей — App Store-дағы ALAN қосымшасында: бір рет сатып аласыз, жазылымсыз.","In the browser on iPhone and iPad the free games are open. All games and levels are in the ALAN app on the App Store — a one-time purchase, no subscription.")}</p>
+    ${buyPoints()}
+    ${buyTiles()}
+    <div class="row"><a class="primary buy-go" id="buyStore" style="text-decoration:none;text-align:center" href="${APPSTORE_LINK}" target="_blank" rel="noopener">${L3("Открыть в App Store","App Store-да ашу","Open in the App Store")}</a></div>
+    <p class="hint-txt" style="margin:0"><a href="#" id="buyCode">${L3("У меня есть код специалиста","Менде маман коды бар","I have a specialist code")}</a></p>`;
+    $("buyStore").onclick=()=>webHit("store"); $("buyCode").onclick=e=>{ e.preventDefault(); if(window.__webCode) window.__webCode(); };
+    return; }
   if(!IS_NATIVE){ b.innerHTML=`<h3>Веб-версия для специалистов</h3><p class="hint-txt">Все уровни открыты по коду доступа. Для домашних занятий родителям — приложение ALAN в App Store.</p><div class="row"><a class="primary" style="text-decoration:none;padding:10px 16px;border-radius:12px" href="${APPSTORE_URL}" target="_blank" rel="noopener">Открыть в App Store</a></div>`; return; }
   b.innerHTML=`<h3 class="buy-h">⭐ ${L3("Полная версия ALAN","ALAN толық нұсқасы","ALAN full version")}</h3>
     ${buyPrice?`<div class="buy-price">${esc(buyPrice)} <small>${L3("один раз — навсегда","бір рет — мәңгілікке","once — forever")}</small></div>`:""}
@@ -7184,9 +7336,27 @@ function renderBuy(){ const b=$("buyBox"); if(!b) return;
 function doBuy(){ buyBusy=true; buyMsg=""; renderBuy();
   IAP.purchaseProduct({productIdentifier:FULL_ID, productType:"inapp"})
     .then(t=>{ if(t && (!t.productIdentifier || t.productIdentifier===FULL_ID)){ diag("pw_paid"); unlockFull(); } return checkOwned(); })
-    .catch(e=>{ const m=String(e&&e.message||e), cn=/cancel/i.test(m); diag(cn?"pw_cancel":"pw_err"); buyMsg=cn?"":L3("Покупка не прошла. Попробуйте позже.","Сатып алу өтпеді. Кейінірек көріңіз.","The purchase did not go through. Please try later."); })
+    .catch(e=>{ const m=String(e&&e.message||e), why=buyErrKind(m); diag(why==="cancel"?"pw_cancel":"pw_err_"+why); try{ S.lastBuyErr=m.slice(0,200); save(); }catch(_){}
+      buyMsg=buyErrText(why); })
     .then(()=>{ buyBusy=false; renderParent(); }); }
-function showBuy(){ diag("pw_view"); if($("parent").hidden) openParent(); setPTab("more"); renderBuy(); const b=$("buyBox"); if(b) b.scrollIntoView({behavior:"smooth", block:"start"}); }
+/* 1.9.8: понятная причина, почему покупка не прошла (раньше было общее «Покупка не прошла») */
+function buyErrKind(m){ m=String(m||"");
+  if(/cancel/i.test(m)) return "cancel";
+  if(/pending/i.test(m)) return "pending";                       /* «Попросить купить» — ждёт одобрения взрослого */
+  if(/allow|permit|restrict|разреш|запрещ|огранич|рұқсат|шектеу/i.test(m)) return "blocked"; /* покупки отключены в «Экранном времени» */
+  if(/network|internet|connect|offline|timed out|сет|интернет|подключ|соединен|байланыс/i.test(m)) return "net";
+  if(/find product|not found/i.test(m)) return "product";
+  return "other"; }
+function buyErrText(k){ return ({
+  cancel:"",
+  pending:L3("Запрос на покупку отправлен взрослому («Попросить купить» в Семейном доступе). Когда его одобрят, полная версия откроется сама.","Сатып алу сұрауы ересекке жіберілді (Отбасылық қолжетімділіктегі «Сатып алуды сұрау»). Мақұлданғанда толық нұсқа өзі ашылады.","A purchase request was sent to the family organizer (Ask to Buy). Once it's approved, the full version unlocks automatically."),
+  blocked:L3("Покупки на этом устройстве отключены. Разрешите их: Настройки → Экранное время → Контент и конфиденциальность → Покупки в iTunes и App Store → Встроенные покупки → Да. Затем попробуйте снова.","Бұл құрылғыда сатып алу өшірілген. Рұқсат етіңіз: Параметрлер → Экран уақыты → Мазмұн және құпиялылық → iTunes және App Store сатып алулары → Кірістірілген сатып алулар → Рұқсат. Содан кейін қайталаңыз.","Purchases are turned off on this device. Allow them: Settings → Screen Time → Content & Privacy Restrictions → iTunes & App Store Purchases → In-app Purchases → Allow. Then try again."),
+  net:L3("Нет связи с App Store. Проверьте интернет и попробуйте ещё раз.","App Store-пен байланыс жоқ. Интернетті тексеріп, қайталаңыз.","Can't reach the App Store. Check your internet connection and try again."),
+  product:L3("App Store сейчас не отвечает. Попробуйте чуть позже.","App Store қазір жауап бермейді. Сәлден соң көріңіз.","The App Store isn't responding right now. Please try a bit later."),
+  other:L3("Покупка не прошла. Проверьте способ оплаты: Настройки → ваше имя вверху → Оплата и доставка. Затем попробуйте ещё раз.","Сатып алу өтпеді. Төлем тәсілін тексеріңіз: Параметрлер → жоғарыдағы атыңыз → Төлем және жеткізу. Содан кейін қайталаңыз.","The purchase didn't go through. Check your payment method: Settings → your name at the top → Payment & Shipping. Then try again.")
+})[k]||""; }
+let buySeenAt=0;
+function showBuy(){ diag("pw_view"); buySeenAt=Date.now(); if($("parent").hidden) openParent(true); setPTab("more"); renderBuy(); const b=$("buyBox"); if(b) b.scrollIntoView({behavior:"smooth", block:"start"}); }
 /* вкладки родительского раздела: блоки раскладываются по вкладкам, видна только выбранная */
 const PTABS=[["kid","Ребенок"],["levels","Уровни"],["game","Игра"],["report","Отчет"],["more","Еще"]];
 const PTAB_OF=["more","more","levels","kid","kid","levels","kid","kid","more","game","game","game","game","game","game","game","game","more","report","report","report","report"];
@@ -7197,7 +7367,7 @@ function renderPTabs(){ const host=$("ptabs"); if(!host) return; const kids=[...
   host.innerHTML=PTABS.map(([k,n])=>`<button data-t="${k}" class="${k===ptab?"on":""}">${n}${k==="levels"&&ready?'<span class="dot"></span>':""}</button>`).join("");
   host.querySelectorAll("button").forEach(b=>b.onclick=()=>setPTab(b.dataset.t)); }
 function setPTab(t){ ptab=t; renderPTabs(); $("parent").scrollTop=0; }
-function openParent(){ if(!S.gearSeen){ S.gearSeen=true; save(); const t=document.querySelector(".gear-tip"); if(t) t.remove(); } clearTimeout(timer); sayGen++; saying=false; try{SS.cancel();}catch(e){} ptab="kid"; renderParent(); $("parent").hidden=false; $("parent").scrollTop=0; }
+function openParent(fromBuy){ if(!fromBuy) diag("pw_parent"); if(!S.gearSeen){ S.gearSeen=true; save(); const t=document.querySelector(".gear-tip"); if(t) t.remove(); } clearTimeout(timer); sayGen++; saying=false; try{SS.cancel();}catch(e){} ptab="kid"; renderParent(); $("parent").hidden=false; $("parent").scrollTop=0; }
 function seg(el, list, isOn, onTap){ el.innerHTML=""; list.forEach(it=>{ const b=document.createElement("button"); b.textContent=it.label; if(isOn(it.v)) b.classList.add("on"); b.onclick=()=>{ onTap(it.v); save(); renderParent(); }; el.appendChild(b); }); }
 const openTracks=new Set(), openSecs=new Set();
 function setLevel(tr, v){ S.lvl[tr]=v; S.st[tr]=1; S.resetAt[tr]=Date.now(); run.streak[tr]=0; run.errs[tr]=0; }
@@ -7320,7 +7490,7 @@ function renderTipsBox(){ const b=$("tipsBox"); if(!b || b.open) return;
     [L3("Не ругайте за повторы","Қайталағаны үшін ұрыспаңыз","Don’t scold repeating"),L3("Эхолалия — это не баловство, а шаг к своей речи: ребёнок пробует слова. Подхватите повтор и превратите его в нужную фразу.","Эхолалия — еркелік емес, өз сөзіне қадам: бала сөздерді байқап көреді. Қайталауды іліп алып, керек фразаға айналдырыңыз.","Echolalia is not mischief but a step toward their own speech. Pick up the repeat and turn it into a useful phrase.")],
     [L3("Короткие фразы и пауза","Қысқа фразалар және үзіліс","Short phrases and a pause"),L3("2–3 слова, одинаково каждый день, и подождите 5 секунд — дайте ребёнку время ответить.","2–3 сөз, күнде бірдей, және 5 секунд күтіңіз — балаға жауап беруге уақыт беріңіз.","2–3 words, the same every day, then wait 5 seconds to give the child time to answer.")]];
   b.innerHTML=`<summary><h3 style="display:inline">${L3("💡 Если ребёнок повторяет (эхолалия)","💡 Бала қайталаса (эхолалия)","💡 If your child repeats words (echolalia)")}</h3></summary>`+T.map(([h,p])=>`<p style="margin:10px 0 0"><b>${esc(h)}</b><br>${esc(p)}</p>`).join("")+`<p class="hint-txt" style="margin-top:10px">${L3("Потренироваться помогут игры «Скажи как я» и «Повторялки» в разделе «Говорим».","«Сөйлейміз» бөліміндегі «Мен сияқты айт» және «Қайталамалар» ойындары жаттығуға көмектеседі.","Practice with “Say It Like Me” and “Chants” in the Talking section.")}</p>`; }
-function renderParent(){ setTimeout(v19Boxes,0); renderTipsBox(); renderPrizeBox(); renderPlanBox(); renderMyBox(); if(!$("passBox").matches("[open]")) renderPassBox(); { const en=isEN(), hideEn=e=>{ if(e) e.hidden=en; };
+function renderParent(){ setTimeout(v19Boxes,0); renderTipsBox(); renderMoveBox(); renderPrizeBox(); renderPlanBox(); renderMyBox(); if(!$("passBox").matches("[open]")) renderPassBox(); { const en=isEN(), hideEn=e=>{ if(e) e.hidden=en; };
     hideEn($("kidDatP")&&$("kidDatP").closest("label")); hideEn($("v4Seg")&&$("v4Seg").closest(".row")); hideEn($("v4Seg")&&$("v4Seg").closest(".row").nextElementSibling);
     document.querySelectorAll("#parent summary").forEach(sm=>{ const t=(KK_ORIG.get(sm.firstChild)||sm.textContent); if(/Фото семьи/.test(t)) sm.closest("details").hidden=en; }); }
   { const kk=isFL(), d=$("dayEd"), r=$("meRecs"); if(d) d.closest("details").hidden=kk; if(r){ r.hidden=kk; let e=r.previousElementSibling; for(let i=0;i<2&&e;i++){ e.hidden=kk; e=e.previousElementSibling; } } }
@@ -7362,7 +7532,7 @@ function renderParent(){ setTimeout(v19Boxes,0); renderTipsBox(); renderPrizeBox
   $("repShare").onclick=()=>{ try{ navigator.share({title:kidName()+L3(" — отчёт"," — есеп"," — report"), text:$("repText").value}); }catch(e){} };
   const last=a=>a.slice(-20), rows=[];
   ["na","v","pod","ryadom","iz"].forEach(k=>{ const a=last(S.log.filter(l=>l.ty==="pred" && (" "+l.task+" ").includes(" "+PREPS[k].w+" "))); if(a.length) rows.push({n:`Предлог ${PREPS[k].w}`, a}); });
-  ["iz","act","opp","grp","skn","kdel","dng","seq","need","shop","city","talk","life","prac","plan","myw","swap","guess","scene","daytalk","likes","trace","write","dots","paint","finish","rb","syl","cw","nel","ask","mood","go","me","words","letters","chto","gde","kto","delaet","sent","kakoy","form","say","day","read","odd","listen","mine","want","why","count","line","echo","chant","blow","zvuk","tale"].forEach(k=>{ const a=last(S.log.filter(l=>l.ty===k)); if(a.length) rows.push({n:TYPE_NAMES[k], a}); });
+  ["chg","iz","act","opp","grp","skn","kdel","dng","seq","need","shop","city","talk","life","prac","plan","myw","swap","guess","scene","daytalk","likes","trace","write","dots","paint","finish","rb","syl","cw","nel","ask","mood","go","me","words","letters","chto","gde","kto","delaet","sent","kakoy","form","say","day","read","odd","listen","mine","want","why","count","line","echo","chant","blow","zvuk","tale"].forEach(k=>{ const a=last(S.log.filter(l=>l.ty===k)); if(a.length) rows.push({n:TYPE_NAMES[k], a}); });
   const tries=S.log.filter(l=>l.ty==="sayTry").slice(-50), ec=k=>tries.filter(l=>(l.err||[]).includes(k)).length;
   const errTiles = tries.length ? ["ending","prep","miss"].map(k=>`<div class="stat"><b>${ec(k)}</b><div>Голосом: ${({ending:"ошибки в окончаниях",prep:"не тот предлог",miss:"пропущенные слова"})[k]}</div></div>`).join("") : "";
   $("stats").innerHTML = rows.length||tries.length ? rows.map(r=>`<div class="stat"><b>${r.a.filter(x=>x.ok).length} из ${r.a.length}</b><div>${r.n}</div></div>`).join("")+errTiles : `<p class="hint-txt">Здесь появятся результаты по каждому типу заданий.</p>`;
@@ -7375,7 +7545,166 @@ function renderParent(){ setTimeout(v19Boxes,0); renderTipsBox(); renderPrizeBox
 }
 
 refreshMascot(); applyCalm();
+/* ===== 1.9.7: «Двигаемся и говорим» — советы родителям от специалиста АФК (бесплатно) ===== */
+const MOVE_RULES=[
+  ["Безопасность прежде всего","Қауіпсіздік бәрінен маңызды","Safety first",
+   "Перед занятиями посоветуйтесь с врачом или специалистом АФК/ЛФК, особенно если у ребёнка ДЦП, эпилепсия, проблемы с суставами, сердцем или тонусом мышц. Учитывайте возможности именно вашего ребёнка. Не занимайтесь через боль, сопротивление или сильную усталость: если ребёнку больно, страшно или он устал — остановитесь. При эпилепсии учитывайте триггеры приступов и советы невролога. При ДЦП, гипотонусе и проблемах с суставами подбирайте положение тела и нагрузку вместе со специалистом.",
+   "Жаттығу алдында дәрігермен немесе БДШ/ЕДШ маманымен ақылдасыңыз, әсіресе балада БЦА, эпилепсия, буын, жүрек немесе бұлшықет тонусы мәселелері болса. Дәл өз балаңыздың мүмкіндіктерін ескеріңіз. Ауырсынуға, қарсылыққа немесе қатты шаршауға қарамай жаттықпаңыз: балаға ауырса, қорқыныш болса немесе шаршаса — тоқтаңыз. Эпилепсияда ұстама қоздырғыштары мен невролог кеңестерін ескеріңіз. БЦА, гипотонус және буын мәселелерінде дене қалпы мен жүктемені маманмен бірге таңдаңыз.",
+   "Talk to a doctor or an adaptive PE / physiotherapy specialist first, especially if your child has cerebral palsy, epilepsy, or joint, heart or muscle-tone problems. Go by what your own child can do. Never push through pain, resistance or strong tiredness: if your child is hurting, scared or tired — stop. With epilepsy, keep to the neurologist's advice and known seizure triggers. With cerebral palsy, low muscle tone or joint problems, choose positions and load together with a specialist."],
+  ["Понемногу, но каждый день","Аздап, бірақ күн сайын","A little, but every day",
+   "Лучше заниматься регулярно и понемногу, чем редко и долго. Начинайте с нескольких минут, ориентируясь на состояние ребёнка, и усложняйте постепенно.",
+   "Сирек әрі ұзақ емес, жиі әрі аздап жаттыққан дұрыс. Баланың жағдайына қарап бірнеше минуттан бастап, біртіндеп күрделендіріңіз.",
+   "Short and regular beats long and rare. Start with a few minutes, follow how your child feels, and make it harder step by step."],
+  ["Играйте, а не тренируйте","Жаттықтырмай, ойнаңыз","Play, don't drill",
+   "Двигайтесь вместе с ребёнком, хвалите за попытку, а не за результат. Проговаривайте всё, что делаете. Не требуйте обязательно повторять слова: ребёнок может отвечать жестом, взглядом, звуком или карточкой.",
+   "Баламен бірге қозғалыңыз, нәтижеге емес, талпынысқа мақтаңыз. Не істеп жатқаныңызды айтып отырыңыз. Сөздерді міндетті түрде қайталауды талап етпеңіз: бала ыммен, көзқараспен, дыбыспен немесе карточкамен жауап бере алады.",
+   "Move together with your child and praise the effort, not the result. Say out loud what you are doing. Don't demand that words are repeated: your child may answer with a gesture, a look, a sound or a picture card."],
+  ["Освободите место","Орын босатыңыз","Make room",
+   "Уберите острые углы, острые предметы и скользкие коврики, приготовьте устойчивую опору. Занимайтесь в удобной одежде, босиком или в нескользящих носках, и всё время будьте рядом.",
+   "Үшкір бұрыштарды, үшкір заттарды және тайғақ кілемшелерді алып тастаңыз, берік тірек дайындаңыз. Ыңғайлы киіммен, жалаңаяқ немесе тайғанамайтын шұлықпен жаттығыңыз және үнемі қасында болыңыз.",
+   "Remove sharp corners, sharp objects and slippery rugs, and have a steady support ready. Wear comfortable clothes, go barefoot or in non-slip socks, and stay close all the time."]];
+const MOVE_SIGN=["Материал подготовлен при участии специалиста по адаптивной физической культуре (АФК). Это домашние игровые рекомендации, а не лечебная программа, и они не заменяют занятий со специалистом.",
+  "Материал бейімделген дене шынықтыру (БДШ) маманының қатысуымен дайындалды. Бұл емдік бағдарлама емес, үйде ойнауға арналған кеңестер, олар маманмен сабақты алмастырмайды.",
+  "Prepared with an adaptive physical education specialist. These are playful home ideas, not a treatment programme, and they don't replace sessions with a specialist."];
+const MOVE=[
+ {id:"hands",e:"✋",n:["Пальчики и руки","Саусақтар мен қолдар","Fingers and hands"],t:[
+  ["finger","🖐️",["Пальчиковые игры со стишком","Өлеңмен саусақ ойындары","Finger rhymes"],
+   ["Загибайте пальчики ребёнка по одному под короткий стишок («Этот пальчик — дедушка…»). Когда выучит, пусть показывает сам, а вы говорите. Руки и слова работают вместе, и стишок легче запомнить.",
+    "Қысқа өлеңмен баланың саусақтарын бір-бірден бүгіңіз («Бұл саусақ — атам…»). Үйренгенде өзі көрсетсін, ал сіз айтыңыз. Қол мен сөз бірге жұмыс істейді, өлең оңай есте қалады.",
+    "Fold your child's fingers one by one to a short rhyme (“This little finger is grandpa…”). Once learned, let your child show it while you say it. Hands and words work together and the rhyme sticks."]],
+  ["pegs","📎",["Прищепки","Қыстырғыштар","Clothes pegs"],
+   ["Цепляйте бельевые прищепки на край коробки, потом снимайте. Каждую называйте: «Красная! Синяя!»","Кір қыстырғыштарын қорап шетіне қыстырып, кейін алыңыз. Әрқайсысын атаңыз: «Қызыл! Көк!»","Clip clothes pegs onto the edge of a box, then take them off. Name each one: “Red! Blue!”"],
+   ["Если у ребёнка слабые кисти или сниженный тонус, начните с крупных мягких прищепок и не требуйте сильно сжимать.","Баланың білезігі әлсіз немесе тонусы төмен болса, ірі жұмсақ қыстырғыштардан бастаңыз және қатты қысуды талап етпеңіз.","If your child's hands are weak or muscle tone is low, start with big soft pegs and don't ask for a strong squeeze."]],
+  ["beans","🫘",["Сокровища в крупе","Жармадағы қазына","Treasure in beans"],
+   ["Спрячьте 3–4 игрушки в миску с фасолью или горохом. Ребёнок ищет на ощупь и называет находку: «Мишка!»","3–4 ойыншықты үрме бұршақ немесе асбұршақ салынған ыдысқа жасырыңыз. Бала сипап іздейді де, тапқанын атайды: «Аю!»","Hide 3–4 toys in a bowl of dry beans or peas. Your child searches by touch and names the find: “Teddy!”"],
+   ["Занимайтесь только рядом с ребёнком: мелкие предметы нельзя тянуть в рот.","Тек баланың қасында болыңыз: ұсақ заттарды аузына салуға болмайды.","Stay right next to your child: small items must not go into the mouth."]],
+  ["clay","🟠",["Лепка","Мүсіндеу","Play dough"],
+   ["Скатайте вместе из пластилина или солёного теста шарик, колбаску, лепёшку. Говорите, что делаете: «Катаем… давим… хлоп!» Мягкий материал подходит и слабым ручкам.","Пластилиннен немесе тұзды қамырдан бірге шар, шұжық, күлше жасаңыз. Не істеп жатқаныңызды айтыңыз: «Домалатамыз… басамыз… шап!» Жұмсақ материал әлсіз қолдарға да жарайды.","Roll a ball, a sausage and a pancake from play dough together. Say what you do: “Roll… press… pat!” Soft dough suits weak little hands too."]],
+  ["paper","📰",["Рвём и мнём бумагу","Қағазды жыртамыз, умаждаймыз","Tear and scrunch paper"],
+   ["Рвите старые журналы на полоски, мните в комки и бросайте «снежки» в корзину со словом «Бах!». Это хорошо разогревает пальцы перед рисованием.","Ескі журналдарды жолақтарға жыртып, умаждап, «Бах!» деп себетке «қарлы кесек» лақтырыңыз. Бұл сурет салар алдында саусақтарды жақсы жылытады.","Tear old magazines into strips, scrunch them into balls and throw “snowballs” into a basket: “Bang!” A great finger warm-up before drawing."]],
+  ["buttons","🧥",["Пуговицы и молнии","Түймелер мен сырма","Buttons and zips"],
+   ["Застёгивайте вместе крупные пуговицы, молнию, липучки на своей одежде. «Застегнули!» Так ребёнок становится самостоятельнее.","Өз киіміңіздегі ірі түймелерді, сырманы, жабысқақты бірге түймелеңіз. «Түймеледік!» Осылай бала дербес бола түседі.","Do up big buttons, zips and Velcro together on your own clothes. “Done up!” This builds independence too."]]]},
+ {id:"bal",e:"🦩",n:["Равновесие и координация","Тепе-теңдік және үйлесім","Balance and coordination"],t:[
+  ["tape","➖",["Дорожка из скотча","Скотчтан жол","Tape path"],
+   ["Наклейте на пол полоску малярного скотча длиной 2–3 метра. Ребёнок идёт по ней, как по мостику, а вы говорите: «Шаг… ещё шаг… пришли!» Сначала держите за руку, потом пусть идёт сам.","Еденге 2–3 метр малярлық скотч жапсырыңыз. Бала көпір үстімен жүргендей жүреді, ал сіз айтасыз: «Қадам… тағы қадам… жеттік!» Алдымен қолынан ұстаңыз, кейін өзі жүрсін.","Stick a 2–3 metre strip of masking tape on the floor. Your child walks along it like a bridge while you say: “Step… another step… there!” Hold hands first, then let them walk alone."]],
+  ["stork","🦩",["Стоим как цапля","Тырна сияқты тұрамыз","Stand like a stork"],
+   ["Постойте вместе на одной ноге, считая вслух: «Раз, два, три!» Если трудно, пусть ребёнок держится за стену или за вашу руку. Потом поменяйте ногу.","Бірге бір аяқпен тұрып, дауыстап санаңыз: «Бір, екі, үш!» Қиын болса, бала қабырғаға немесе қолыңызға сүйенсін. Сосын аяқты ауыстырыңыз.","Stand on one leg together and count out loud: “One, two, three!” If it's hard, your child holds the wall or your hand. Then switch legs."],
+   ["При ДЦП, нарушениях равновесия и нестабильных суставах начинайте, держась за опору.","БЦА, тепе-теңдік бұзылысы және буын тұрақсыздығы болса, тірекке сүйеніп бастаңыз.","With cerebral palsy, balance problems or unstable joints, start by holding a support."]],
+  ["steps","🧸",["Перешагиваем препятствия","Кедергілерден аттаймыз","Step over obstacles"],
+   ["Разложите на полу подушки, книги или игрушки. Ребёнок перешагивает каждое и называет: «Подушка! Мишка!» Так тренируются и шаг, и словарь.","Еденге жастық, кітап немесе ойыншықтар қойыңыз. Бала әрқайсысынан аттап, атын айтады: «Жастық! Аю!» Қадам да, сөздік қор да жаттығады.","Lay pillows, books or toys on the floor. Your child steps over each one and names it: “Pillow! Teddy!” Both steps and words get practice."],
+   ["Будьте рядом и страхуйте, чтобы ребёнок не ушибся, если оступится; уберите поблизости острые углы.","Қасында болып, бала сүрінсе соғылып қалмас үшін сақтандырыңыз; жақын маңдағы үшкір бұрыштарды алыңыз.","Stay close and spot your child so a stumble doesn't hurt; remove sharp corners nearby."]],
+  ["pillows","🛋️",["Подушечные кочки","Жастық төмпешіктер","Pillow stepping stones"],
+   ["Разложите диванные подушки, как кочки на болоте, и шагайте с одной на другую. Мягкая неровная опора учит держать равновесие.","Диван жастықтарын батпақтағы төмпешіктердей қойып, біреуінен біреуіне аттаңыз. Жұмсақ тегіс емес тірек тепе-теңдік сақтауды үйретеді.","Lay sofa cushions like stepping stones in a swamp and step from one to the next. A soft, uneven surface teaches balance."],
+   ["Подушки не должны скользить по полу. Будьте рядом и страхуйте ребёнка.","Жастықтар еденде тайғанамауы керек. Қасында болып, баланы сақтандырыңыз.","Cushions must not slide on the floor. Stay close and spot your child."]],
+  ["ball","⚽",["Ловим и катаем мяч","Доп домалатамыз, қағамыз","Roll and catch a ball"],
+   ["Сидя на полу ноги врозь, катайте друг другу мяч со словами «Тебе!» — «Мне!». Когда получается, бросайте и ловите большой лёгкий мяч стоя.","Еденде аяқты алшақ қойып отырып, бір-біріңізге «Саған!» — «Маған!» деп доп домалатыңыз. Шыққанда, үлкен жеңіл допты тұрып лақтырып, қағып алыңыз.","Sit on the floor legs apart and roll a ball to each other: “To you!” — “To me!” When that works, throw and catch a big light ball standing up."]],
+  ["mirror","🪞",["Зеркало","Айна","Mirror"],
+   ["Вы делаете простое движение — руки вверх, хлопок, наклон, — ребёнок повторяет. Называйте каждое: «Руки вверх!» Потом поменяйтесь: показывает ребёнок, а вы повторяете.","Сіз қарапайым қимыл жасайсыз — қол жоғары, шапалақ, еңкею, — бала қайталайды. Әрқайсысын атаңыз: «Қол жоғары!» Сосын ауысыңыз: бала көрсетеді, сіз қайталайсыз.","You make a simple move — arms up, a clap, a bend — and your child copies. Name each one: “Arms up!” Then swap: your child shows, you copy."]],
+  ["twohands","🙌",["Две руки вместе","Екі қол бірге","Both hands together"],
+   ["Сядьте напротив ребёнка: поднимайте обе руки, опускайте, разводите в стороны, хлопайте ладонями — ребёнок повторяет за вами. Называйте: «Вверх! Вниз! Хлоп!» Так тренируется работа двух рук вместе и ощущение своего тела.","Баланың қарсысына отырыңыз: екі қолды көтеріңіз, түсіріңіз, екі жаққа жайыңыз, алақанды шапалақтаңыз — бала сізден кейін қайталайды. Атаңыз: «Жоғары! Төмен! Шап!» Екі қолдың бірге жұмысы мен дене сезімі жаттығады.","Sit facing your child: raise both arms, lower them, spread them out, clap — your child copies you. Name it: “Up! Down! Clap!” This trains both hands working together and body awareness."]]]},
+ {id:"crawl",e:"🐻",n:["Ползаем, прыгаем, лазаем","Еңбектейміз, секіреміз, өрмелейміз","Crawl, jump, climb"],t:[
+  ["tunnel","🕳️",["Тоннель","Туннель","Tunnel"],
+   ["Сделайте тоннель из стульев и пледа (плед сверху на стулья) или из большой коробки. Ребёнок проползает на четвереньках, а вы ждёте на выходе: «Где ты? Вот он!» Ползание задействует обе стороны тела.","Орындықтар мен пледтен (плед орындықтардың үстіне) немесе үлкен қораптан туннель жасаңыз. Бала төрттағандап өтеді, сіз шыға берісте күтесіз: «Қайдасың? Міне!» Еңбектеу дененің екі жағын да жұмыс істетеді.","Make a tunnel from chairs and a blanket (blanket over the chairs) or a big box. Your child crawls through on all fours while you wait at the exit: “Where are you? There you are!” Crawling uses both sides of the body."]],
+  ["animals","🐸",["Звериная походка","Аңдар жүрісі","Animal walks"],
+   ["Ходите вместе, как разные звери: мишка на четвереньках, зайка прыжками, лягушка вприсядку. Перед каждым говорите: «А теперь мы — зайки!» Можно добавить звук зверя.","Бірге әртүрлі аңдардай жүріңіз: аю төрттағандап, қоян секіріп, бақа отырып. Әрқайсысының алдында айтыңыз: «Ал енді біз — қояндармыз!» Аңның дыбысын қосуға болады.","Walk together like different animals: a bear on all fours, a bunny hopping, a frog squatting. Before each one say: “Now we are bunnies!” Add the animal's sound."]],
+  ["jump","🦘",["Прыжки на месте","Орнында секіру","Jumping on the spot"],
+   ["Прыгайте на двух ногах вместе с ребёнком, держась за руки, и считайте: «Раз — прыг, два — прыг!» Если прыгать пока трудно, начните с пружинистых приседаний.","Баламен қол ұстасып, екі аяқпен секіріп, санаңыз: «Бір — секір, екі — секір!» Секіру әзірге қиын болса, серіппелі отырып-тұрудан бастаңыз.","Jump on two feet with your child, holding hands, and count: “One — jump, two — jump!” If jumping is still hard, start with bouncy knee bends."]],
+  ["line","↔️",["Прыжки через линию","Сызықтан секіру","Jump over the line"],
+   ["Перепрыгивайте через полоску скотча на полу вперёд и назад: «Вперёд!» — «Назад!». Так ребёнок учит слова про направление. Если прыгать пока не получается, пусть перешагивает через невысокую коробку.","Едендегі скотч жолақтан алға-артқа секіріңіз: «Алға!» — «Артқа!» Бала бағыт сөздерін үйренеді. Секіру әлі шықпаса, аласа қораптан аттап өтсін.","Jump forwards and backwards over a strip of tape: “Forward!” — “Back!” Your child learns direction words. If jumping doesn't work yet, step over a low box instead."]],
+  ["snake","🐍",["Мостик и змейка","Көпір мен жылан","Bridge and snake"],
+   ["Ребёнок проползает под вашими ногами, как под мостиком, или ползёт «змейкой» на животе. «Ползём под мостом!» Если не хочет — проползите змейкой вместе: на животе, не поднимая таз, помогая руками и ногами.","Бала аяғыңыздың астынан көпірдің астынан өткендей еңбектейді немесе ішімен «жылан» болып жорғалайды. «Көпір астымен өтеміз!» Қаламаса — бірге жылан болып жорғалаңыз: ішпен, жамбасты көтермей, қол-аяқпен көмектесіп.","Your child crawls under your legs like under a bridge, or slithers like a snake on the tummy. “Under the bridge!” If they don't want to, slither together: on your tummies, hips down, helping with arms and legs."]],
+  ["playground","🛝",["Детская площадка","Балалар алаңы","Playground"],
+   ["На прогулке лазайте по лесенкам и горкам по возрасту ребёнка, страхуя его рукой. Называйте, что делаете: «Вверх! Вниз! Съезжаем!»","Серуенде баланың жасына сай баспалдақ пен төбешіктерге қолмен сақтандырып өрмелеңіз. Не істеп жатқаныңызды атаңыз: «Жоғары! Төмен! Сырғанаймыз!»","At the playground climb ladders and slides suited to your child's age, spotting with your hand. Name what you do: “Up! Down! Slide!”"]]]},
+ {id:"breath",e:"🌬️",n:["Дыхание","Тыныс алу","Breathing"],w:["Дыхательные игры — 2–3 минуты, не дольше: может закружиться голова. При головокружении, одышке или дискомфорте сразу остановитесь.","Тыныс ойындары — 2–3 минут, артық емес: бас айналуы мүмкін. Бас айналса, ентіксе немесе жайсыз болса, бірден тоқтаңыз.","Breathing games: 2–3 minutes, no longer, or your child may get dizzy. Stop at once if there's dizziness, shortness of breath or discomfort."],t:[
+  ["feather","🪶",["Дуем на лёгкое","Жеңіл затқа үрлейміз","Blow on light things"],
+   ["Дуйте на пёрышко, ватный шарик или бумажный кораблик в тазике с водой. Вдох носом, длинный плавный выдох ртом. То же можно делать в игре «Подуй!» в ALAN.","Қауырсынға, мақта шарға немесе су толы легендегі қағаз кемеге үрлеңіз. Мұрынмен дем алып, аузымен ұзақ әрі баяу дем шығарыңыз. ALAN-дағы «Үрле!» ойынында да осылай жасауға болады.","Blow on a feather, a cotton ball or a paper boat in a bowl of water. Breathe in through the nose, a long smooth breath out through the mouth. You can do the same in ALAN's “Blow!” game."],
+   ["Не берите мелкие предметы, которые ребёнок может случайно вдохнуть.","Бала байқаусызда тыныс жолына тартып алатын ұсақ заттарды алмаңыз.","Don't use small items your child could breathe in by accident."]],
+  ["bubbles","🫧",["Мыльные пузыри","Сабын көпіршіктері","Soap bubbles"],
+   ["Дуйте вместе мыльные пузыри: медленно — получается большой, быстро — много маленьких. Лопайте их пальцем со словом «Поп!».","Бірге сабын көпіршігін үрлеңіз: баяу — үлкені шығады, жылдам — көп кішкентайы. Саусақпен «Поп!» деп жарыңыз.","Blow bubbles together: slowly for one big bubble, fast for lots of small ones. Pop them with a finger: “Pop!”"]],
+  ["belly","🧸",["Надуваем животик","Ішті үрлейміз","Belly breathing"],
+   ["Ребёнок лежит на спине, на животе лёгкая игрушка. На вдохе она поднимается, на выдохе опускается: «Вверх… вниз…» Спокойное упражнение, хорошо перед сном.","Бала шалқасынан жатады, ішінде жеңіл ойыншық. Дем алғанда ол көтеріледі, шығарғанда түседі: «Жоғары… төмен…» Тыныш жаттығу, ұйқы алдында жақсы.","Your child lies on their back with a light toy on the tummy. It rises on the breath in and falls on the breath out: “Up… down…” A calm one, good before bed."]],
+  ["longsound","〰️",["Длинный звук","Ұзақ дыбыс","Long sound"],
+   ["На одном выдохе тяните звук: «А-а-а», «У-у-у», «М-м-м», а рукой ведите по столу длинную дорожку. Кто дольше протянет? Дыхание учится работать вместе с голосом.","Бір дем шығарумен дыбысты созыңыз: «А-а-а», «У-у-у», «М-м-м», ал қолмен үстел бойымен ұзын жол сызыңыз. Кім ұзағырақ созады? Тыныс дауыспен бірге жұмыс істеуге үйренеді.","On one breath out, stretch a sound: “Ah-h-h”, “Oo-o-o”, “Mm-m-m” while your hand draws a long path on the table. Who lasts longer? Breath learns to work with the voice."]]]},
+ {id:"rhythm",e:"👏",n:["Ритм: движение и слова","Ырғақ: қимыл мен сөз","Rhythm: movement and words"],t:[
+  ["syll","👏",["Хлопаем слоги","Буынға шапалақтаймыз","Clap the syllables"],
+   ["Произносите слово по слогам и хлопайте на каждый: «Со-ба-ка» — три хлопка. Начните с имени ребёнка и слов из двух слогов. Похожая игра есть в ALAN — «Руки и ритм».","Сөзді буындап айтып, әрқайсысына шапалақтаңыз: «Мы-сық» — екі шапалақ. Баланың атынан және екі буынды сөздерден бастаңыз. ALAN-да ұқсас ойын бар — «Қол мен ырғақ».","Say a word syllable by syllable and clap on each: “Ba-na-na” — three claps. Start with your child's name and two-syllable words. ALAN has a similar game, “Hands and rhythm”."]],
+  ["march","🥁",["Шагаем под счёт","Санап адымдаймыз","March and count"],
+   ["Маршируйте по комнате и считайте вслух до пяти или до десяти. Потом пусть считает ребёнок, а вы шагаете под его счёт.","Бөлмеде адымдап, бестен немесе онға дейін дауыстап санаңыз. Сосын бала санасын, ал сіз оның санағымен адымдаңыз.","March around the room and count out loud to five or ten. Then your child counts and you march to their count."]],
+  ["rhyme","🎵",["Стишок с движениями","Қимылмен өлең","Rhyme with moves"],
+   ["Выберите короткий стишок и подберите к каждой строчке движение: присесть, потянуться, покружиться. Через несколько дней останавливайтесь перед последним словом — пусть ребёнок договаривает сам.","Қысқа өлең таңдап, әр жолына қимыл қосыңыз: отыру, созылу, айналу. Бірнеше күннен кейін соңғы сөздің алдында тоқтаңыз — бала өзі аяқтасын.","Pick a short rhyme and give each line a move: squat, stretch, spin. After a few days, pause before the last word and let your child finish it."]],
+  ["stopgo","🚦",["«Стоп — иди»","«Тоқта — жүр»","“Stop — go”"],
+   ["Ребёнок двигается, пока вы говорите «Иди!», и замирает на «Стоп!». Можно показывать карточки «СТОП» и «ИДИ». Потом поменяйтесь: командует ребёнок. Игра учит слушать и управлять телом.","Сіз «Жүр!» дегенде бала қозғалады, «Тоқта!» дегенде қатып қалады. «ТОҚТА» және «ЖҮР» карточкаларын көрсетуге болады. Сосын ауысыңыз: бала басқарады. Ойын тыңдауды және денені басқаруды үйретеді.","Your child moves while you say “Go!” and freezes on “Stop!”. You can show STOP and GO cards. Then swap: your child gives the commands. It teaches listening and body control."]]]},
+ {id:"life",e:"🏠",n:["Движение в обычной жизни","Күнделікті өмірдегі қимыл","Movement in everyday life"],t:[
+  ["helper","🧺",["Помощник по дому","Үйдегі көмекші","Little helper"],
+   ["Давайте несложные задания: отнести лёгкую сумку, сложить игрушки в коробку, протереть стол. Просите коротко: «Положи мяч в коробку» — это и движение, и понимание речи.","Жеңіл тапсырмалар беріңіз: жеңіл сөмкені апару, ойыншықтарды қорапқа салу, үстелді сүрту. Қысқа сұраңыз: «Допты қорапқа сал» — бұл қимыл да, сөзді түсіну де.","Give easy jobs: carry a light bag, put toys in a box, wipe the table. Ask briefly: “Put the ball in the box” — it's movement and understanding speech at once."]],
+  ["stairs","🪜",["По лестнице пешком","Баспалдақпен жаяу","Take the stairs"],
+   ["Вместо лифта поднимайтесь на пару этажей и считайте ступеньки. Ребёнок держится за перила или за вашу руку; если нужно, поддерживайте его так, как ему удобно.","Лифттің орнына бір-екі қабатқа көтеріліп, баспалдақтарды санаңыз. Бала таяныштан немесе қолыңыздан ұстайды; керек болса, оған ыңғайлы етіп сүйемелдеңіз.","Skip the lift for a couple of floors and count the steps. Your child holds the rail or your hand; support them in whatever way suits them."]],
+  ["walk","🍂",["Прогулка со словами","Сөзбен серуен","Walk with words"],
+   ["На улице меняйте темп и называйте его: «Идём медленно… а теперь быстро!», «Идём на носочках». Наступайте на листья и лужицы: «Шуршур!», «Шлёп!»","Далада қарқынды өзгертіп, атап отырыңыз: «Баяу жүреміз… енді жылдам!», «Аяқтың ұшымен жүреміз». Жапырақ пен шалшыққа басыңыз: «Сыбдыр!», «Шалп!»","Outside, change the pace and name it: “Slowly… now fast!”, “On tiptoes”. Step on leaves and puddles: “Crunch!”, “Splash!”"]],
+  ["screen","📵",["Перерыв от экрана","Экраннан үзіліс","Screen break"],
+   ["После 10–15 минут с телефоном или планшетом сделайте вместе минутную разминку: потянуться, присесть, попрыгать. Так даже занятия в ALAN будут полезнее.","Телефон немесе планшетпен 10–15 минуттан кейін бірге бір минуттық жаттығу жасаңыз: созылу, отыру, секіру. Сонда ALAN-дағы сабақтар да пайдалырақ болады.","After 10–15 minutes on a phone or tablet, do a one-minute warm-up together: stretch, squat, jump. Even ALAN sessions work better that way."]],
+  ["carry","🪣",["Собери и перенеси","Жина да апар","Collect and carry"],
+   ["Ребёнок собирает игрушки и складывает в ведро. Ставьте ведро то ближе, то дальше, то повыше: «Положи мишку в ведро!» Так ребёнок двигается и учится выполнять просьбы.","Бала ойыншықтарды жинап, шелекке салады. Шелекті бірде жақын, бірде алыс, бірде биік қойыңыз: «Аюды шелекке сал!» Бала қозғалады және өтінішті орындауды үйренеді.","Your child collects toys and puts them in a bucket. Move the bucket closer, further, higher: “Put the teddy in the bucket!” Your child moves and learns to follow requests."]]]}];
+
+const mvK=()=>isEN()?2:isKK()?1:0;
+const MV_ALL=()=>{ const o=[]; MOVE.forEach(sec=>sec.t.forEach((x,i)=>o.push({id:x[0], e:x[1], t:x[2], b:x[3], w:x[4], sec, i}))); return o; };
+const mvDay=()=>{ const d=new Date(); return Math.floor(new Date(d.getFullYear(),d.getMonth(),d.getDate()).getTime()/864e5); };
+function moveTipOfDay(off){ const all=MV_ALL(), fb=S.mvFb||{}; let pool=all.filter(x=>fb[x.id]!=="hard" && fb[x.id]!=="no"); if(!pool.length) pool=all;
+  const d=mvDay()+(off||0); return pool[((d*7)%pool.length+pool.length)%pool.length]; }
+function moveTipHtml(){ if(S.mvHide===mvDay()) return ""; const t=moveTipOfDay(0), k=mvK(); if(!t) return "";
+  return `<div class="mv-tip" id="mvTip" role="button"><span class="mvt-i" aria-hidden="true">${t.e}</span><span><b>${L3("Совет дня для взрослых","Ересектерге күн кеңесі","Tip of the day for grown-ups")}</b><span>${esc(t.t[k])}</span></span><span class="mvt-x" aria-label="${esc(L3("Скрыть до завтра","Ертеңге дейін жасыру","Hide until tomorrow"))}">✕</span></div>`; }
+function renderMoveBox(){ const b=$("moveBox"); if(!b) return; const fb=S.mvFb||{}, ok=Object.values(fb).filter(v=>v==="ok").length;
+  b.innerHTML=`<h3>${L3("🤸 Двигаемся и говорим","🤸 Қозғаламыз және сөйлейміз","🤸 Move and talk")}</h3><p style="margin:4px 0 10px">${L3("32 игры-упражнения для дома от специалиста по адаптивной физкультуре: движение вместе со словами.","Бейімделген дене шынықтыру маманынан үйге арналған 32 ойын-жаттығу: қимыл мен сөз бірге.","32 playful home exercises from an adaptive PE specialist: movement together with words.")}${ok?` ${L3("Получилось:","Шықты:","Done:")} <b>${ok}</b>.`:""}</p><button class="big-btn" id="mvOpen">${L3("Открыть","Ашу","Open")}</button>`;
+  $("mvOpen").onclick=()=>openMove(); }
+let mvCur=null;
+function openMove(id){ $("move").hidden=false; $("mvBack").textContent=L3("Назад","Артқа","Back"); $("mvTitle").textContent=L3("Двигаемся и говорим","Қозғаламыз және сөйлейміз","Move and talk");
+  { const t=document.querySelector(".gear-tip"); if(t) t.remove(); }
+  if(id) mvCard(id); else mvIndex(); $("move").scrollTop=0; }
+function mvClose(){ $("move").hidden=true; if(!$("parent").hidden) renderMoveBox(); else renderHome(); }
+function mvIndex(){ mvCur=null; const k=mvK(), fb=S.mvFb||{}, F={ok:"👍",hard:"😓",no:"🙅"};
+  $("mvBack").onclick=mvClose;
+  $("mvBody").innerHTML=`<details class="mv-note"><summary>⚠️ ${esc(MOVE_RULES[0][k])}. ${L3("Все правила","Барлық ережелер","All rules")} ›</summary>${MOVE_RULES.map(r=>`<p><b>${esc(r[k])}.</b> ${esc(r[3+k])}</p>`).join("")}</details>`+
+    MOVE.map(sec=>`<details class="mv-sec"><summary>${sec.e} ${esc(sec.n[k])}<small>${sec.t.length} ›</small></summary>${sec.w?`<div class="mv-w">${esc(sec.w[k])}</div>`:""}${sec.t.map(x=>`<button class="mv-li" data-id="${x[0]}"><span>${x[1]}</span>${esc(x[2][k])}<span class="f">${F[fb[x[0]]]||""}</span></button>`).join("")}</details>`).join("")+
+    `<p class="mv-sign">${esc(MOVE_SIGN[k])}</p>`;
+  $("mvBody").querySelectorAll(".mv-li").forEach(b=>b.onclick=()=>mvCard(b.dataset.id)); $("move").scrollTop=0; }
+function mvCard(id){ const all=MV_ALL(), i=all.findIndex(x=>x.id===id); if(i<0) return mvIndex(); const x=all[i], k=mvK(); mvCur=id;
+  $("mvBack").onclick=mvIndex;
+  const fb=(S.mvFb||{})[id], B=[["ok","👍",L3("Получилось","Шықты","It worked")],["hard","😓",L3("Было трудно","Қиын болды","It was hard")],["no","🙅",L3("Не понравилось","Ұнамады","Didn't like it")]];
+  $("mvBody").innerHTML=`<div class="mv-card"><div class="k">${esc(x.sec.n[k])} · ${x.i+1} ${L3("из","/","of")} ${x.sec.t.length}</div><h3>${x.e} ${esc(x.t[k])}</h3><p>${esc(x.b[k])}</p>${x.w?`<div class="mv-w">${esc(x.w[k])}</div>`:""}${x.sec.w?`<div class="mv-w">${esc(x.sec.w[k])}</div>`:""}</div>
+    <div class="mv-fbh">${L3("Как прошло?","Қалай өтті?","How did it go?")}</div><div class="mv-fb">${B.map(([v,e,n])=>`<button data-v="${v}" class="${fb===v?"on":""}"><i aria-hidden="true">${e}</i>${esc(n)}</button>`).join("")}</div>
+    <div class="mv-nav"><button id="mvPrev">‹ ${L3("Пред.","Алдыңғы","Prev")}</button><button id="mvNext">${L3("След.","Келесі","Next")} ›</button></div>
+    <p class="mv-sign">${esc(MOVE_SIGN[k])}</p>`;
+  $("mvBody").querySelectorAll(".mv-fb button").forEach(b=>b.onclick=()=>{ S.mvFb=S.mvFb||{}; if(S.mvFb[id]===b.dataset.v) delete S.mvFb[id]; else S.mvFb[id]=b.dataset.v; save(); mvCard(id); if(S.remind&&S.remind.on) remindApply(); });
+  $("mvPrev").onclick=()=>mvCard(all[(i-1+all.length)%all.length].id); $("mvNext").onclick=()=>mvCard(all[(i+1)%all.length].id); $("move").scrollTop=0; }
 renderStars(); renderHome(); if(!S.kid || !S.kid.name) openKidSetup();
+if(IS_NATIVE) setTimeout(()=>diag("ver"), 4000);
+/* 1.9.2: карточка для взрослого при запуске. Ребёнок нажимал на закрытые игры, но окно замка видит только он —
+   поэтому при следующем запуске один раз показываем взрослому, сколько раз он хотел новые игры. Не чаще раза в 3 дня. */
+const allGamesN=()=>TRACK_KEYS.filter(x=>TRACKS[x] && (!isFL()||FL_KEYS().includes(x))).length;
+const razRu=n=>{ const a=n%100, b=n%10; return (a>10&&a<15)||b>4||b===0 ? "раз" : b===1 ? "раз" : "раза"; };
+function adultCardDue(){ return PAYWALL && !S.full && (S.lockN||0)>=1 && !!(S.kid&&S.kid.name) && Date.now()-(S.cardAt||0)>3*864e5
+  && !$("splash") && $("parent").hidden && $("kidSetup").hidden && $("play").hidden && !document.querySelector(".overlay:not([hidden])"); }
+function maybeAdultCard(){ if(!adultCardDue()) return;
+  const n=S.lockN, nm=esc(kidName()), f=kidG()==="f", nG=allGamesN(), pr=buyPrice?" — "+esc(buyPrice):"";
+  S.cardAt=Date.now(); S.lockN=0; save(); diag("pw_card");
+  $("adultCardIn").innerHTML=`<p class="ac-h">${L3("Для взрослых","Ересектерге","For grown-ups")}</p>
+    <h2>${L3(`${nm} ${n} ${razRu(n)} ${f?"хотела":"хотел"} открыть новые игры`,`${nm} жаңа ойындарды ${n} рет ашқысы келді`,`${nm} tried to open new games ${n} time${n===1?"":"s"}`)}</h2>
+    <p>${L3(`Полная версия: все ${nG} игр, один раз и навсегда${pr}`,`Толық нұсқа: барлық ${nG} ойын, бір рет және мәңгілікке${pr}`,`Full version: all ${nG} games, pay once and keep forever${pr}`)}</p>
+    <button class="big-btn" id="acLook">${L3("Посмотреть","Көру","Take a look")}</button>
+    <button class="ac-no" id="acNo">${L3("Не сейчас","Қазір емес","Not now")}</button>`;
+  /* 1.9.5: обычное нажатие — защита от ребёнка уже есть дальше (пример на умножение перед оплатой) */ $("acLook").onclick=()=>{ diag("pw_card_tap"); $("adultCard").hidden=true; showBuy(); };
+  $("acNo").onclick=()=>{ $("adultCard").hidden=true; askWhyNotNow(()=>{}, true); }; /* 1.9.5: спрашиваем причину прямо на карточке — здесь родители и уходят */
+  $("adultCard").hidden=false; }
+setTimeout(maybeAdultCard, 2500);
+document.addEventListener("visibilitychange", ()=>{ if(document.visibilityState==="visible") setTimeout(maybeAdultCard, 1500); });
+window.__v192={ maybeAdultCard, adultCardDue, openParent:()=>openParent(),
+  prep:(n,g,l)=>{ $("kidSetup").hidden=true; S.kid={name:n,g:g}; S.lang=l; S.full=false; S.lockN=0; S.cardAt=0; save(); applyLang(); renderHome(); },
+  lockTap:()=>{ const k=TRACK_KEYS.find(x=>isLockedGame(x)); showLocked(k); $("lvlup").hidden=true; lockedOpen=false; },
+  st:()=>({lockN:S.lockN, cardAt:S.cardAt}),
+  clipLines:k=>{ const o=new Set(); [...hurtPhrases(k),...chgPhrases(k),...carePhrases(k),...esPhrases(k),...v197Phrases(k)].forEach(t=>splitSay(t).parts.forEach(x=>{ const v=voiceText(x); if(v) o.add(v); })); return [...o]; },
+  openMove:(id)=>openMove(id), mvTip:()=>moveTipOfDay(0), mvAll:()=>MV_ALL().length, remind:()=>{ S.remind={on:true,h:18,m:0}; save(); },
+  play:(k,l,st)=>{ S.full=true; S.lvl[k]=l; S.st[k]=st||1; start(k); return cur&&cur.right; }, curRight:()=>cur&&cur.right,
+  tryAll:(full)=>{ S.full=!!full; const bad=[]; TRACK_KEYS.forEach(k=>{ try{ start(k); goHome(); $("lvlup").hidden=true; lockedOpen=false; }catch(e){ bad.push(k+": "+e.message); } }); return {n:TRACK_KEYS.length, bad}; } };
 (function(){ const sp=$("splash"); let gone=false; const hide=()=>{ if(gone) return; gone=true; sp.classList.add("out"); setTimeout(()=>sp.remove(),400); };
   sp.addEventListener("pointerdown", hide); setTimeout(hide, matchMedia("(prefers-reduced-motion: reduce)").matches ? 500 : 1300); })();
 /* ================= Казахский, этап 3 (1.8): остальные игры =================
@@ -7520,6 +7849,7 @@ function kkOppTask(repeat){
 /* --- «Қандай?» — түсі мен өлшемі --- */
 const KK_COLW={red:"қызыл",blue:"көк",green:"жасыл",yellow:"сары"}, KK_SIZEW={big:"үлкен",small:"кішкентай"}, KK_CNOM={ball:"доп",tank:"танк",cube:"текше",car:"машина",book:"кітап",apple:"алма"};
 function kkKakoyTask(repeat){
+  if((TRACKS.kakoy.levels[S.lvl.kakoy-1]||{}).kind==="len") return lenTask();
   const L=TRACKS.kakoy.levels[S.lvl.kakoy-1], st=S.st.kakoy;
   if(!repeat || !cur || cur.kind!=="kakoy"){ const o=freshPick(CITEMS), col=rnd(o.colors), size=rnd(["big","small"]); cur={kind:"kakoy", o, col, size, seed:Math.random()}; }
   cur.ty="kakoy"; const o=cur.o, C=COL(cur.col), Z=SIZES[cur.size], nom=KK_CNOM[o.id], cw=KK_COLW[cur.col], zw=KK_SIZEW[cur.size];
@@ -8687,6 +9017,7 @@ const FL_MINE = {
       own:{apple:"apple",milk:"milk",water:"water",candy:"candy",banana:"banana",book:"book"},
       aQ:v=>`Are you ${v}?`, aR:v=>`I am ${v}`, aOk:v=>`Are you ${v}? — Yes, I am ${v}!`, aErr:v=>`About yourself we say: I am ${v}.`, chip:"ANSWER"}};
 function flMineTask(repeat){
+  if((TRACKS.mine.levels[S.lvl.mine-1]||{}).kind==="has") return hasTask();
   const L=TRACKS.mine.levels[S.lvl.mine-1], st=S.st.mine, k=L.kind, M=FL_MINE[flLang()];
   if(!repeat || !cur || cur.kind!=="mine") cur={kind:"mine", seed:Math.random()};
   if(k==="answer" || k==="answerV") return flMineAnswer(k==="answerV", st);
@@ -9218,10 +9549,15 @@ function renderProgBox(){ const b=$("progBox"); if(!b) return; const D=14, day=8
 /* ---- напоминание о занятии (только в приложении) ---- */
 const LN = () => capPlugin("LocalNotifications");
 function remindText(){ const n=kidName(); return L3(`Пора позаниматься! ${n} ждёт игру в ALAN 🙂`,`Сабақ уақыты! ${n} ALAN-да ойнауды күтіп тұр 🙂`,`Time to practice! ${n} is waiting to play ALAN 🙂`); }
+/* 1.9.7: вместо одного повторяющегося — 14 напоминаний вперёд, в каждом свой «совет дня»; пересобираются при каждом запуске */
+const REM_IDS=Array.from({length:15},(_,i)=>({id:1901+i}));
 function remindApply(){ const P=LN(); if(!P) return Promise.resolve(false); const r=S.remind||{};
-  return Promise.resolve(P.cancel({notifications:[{id:1901}]})).catch(()=>{}).then(()=>{ if(!r.on) return true;
+  return Promise.resolve(P.cancel({notifications:REM_IDS})).catch(()=>{}).then(()=>{ if(!r.on) return true;
     return P.requestPermissions().then(perm=>{ if(perm && perm.display && perm.display!=="granted") return false;
-      return P.schedule({notifications:[{id:1901, title:"ALAN", body:remindText(), schedule:{on:{hour:r.h, minute:r.m}, allowWhileIdle:true}}]}).then(()=>true); }); }).catch(()=>false); }
+      const now=new Date(), list=[]; for(let d=0; d<15 && list.length<14; d++){ const at=new Date(now.getFullYear(),now.getMonth(),now.getDate()+d,r.h,r.m,0); if(at<=now) continue;
+        const t=moveTipOfDay(d), k=mvK(); list.push({id:1901+list.length, title:"ALAN", body:remindText()+(t?"\n"+L3("Совет дня: ","Күн кеңесі: ","Tip of the day: ")+t.t[k]:""), schedule:{at, allowWhileIdle:true}}); }
+      return P.schedule({notifications:list}).then(()=>true); }); }).catch(()=>false); }
+setTimeout(()=>{ try{ if(S.remind&&S.remind.on) remindApply(); }catch(e){} }, 4000);
 function renderRemind(){ const box=$("remindRow"); if(!box) return; if(!LN()){ box.innerHTML=""; return; }
   const r=S.remind||{on:false,h:18,m:0}, hh=String(r.h).padStart(2,"0")+":"+String(r.m).padStart(2,"0");
   box.innerHTML=`<div class="row" style="flex-wrap:wrap;gap:8px;margin-top:10px"><span>${L3("Напоминать каждый день:","Күн сайын еске салу:","Remind me every day:")}</span><span class="seg" id="remSeg"><button data-v="0" class="${r.on?"":"on"}">${L3("Выкл","Өшірулі","Off")}</button><button data-v="1" class="${r.on?"on":""}">${L3("Вкл","Қосулы","On")}</button></span><input type="time" id="remTime" value="${hh}" style="font-size:17px;padding:6px 8px;border-radius:10px;border:1px solid #CFD8DC"${r.on?"":" disabled"}><span class="msg" id="remMsg"></span></div>`;
@@ -9237,16 +9573,182 @@ function v19Boxes(){ const kb=$("kidsBox"), pb=$("progBox"); const par=kb&&kb.pa
   renderKidsBox(); renderProgBox(); }
 
 window.__v19={busy:()=>busy, mode:()=>mode, cur:()=>cur, blowScene};
-function v19Phrases(k){ return [...blowPhrases(k), ...zvukPhrases(k), ...talePhrases(k)]; }
+/* ===== 1.9.6: «Где болит?» — бесплатный инструмент на каждый день (не игра): ребёнок показывает часть тела или состояние, Вера говорит за него ===== */
+const HURT_PARTS=[ // id, ru label, kk label, en label, ru phrase, kk phrase, en phrase
+  ["head","Голова","Бас","Head","У меня болит голова.","Басым ауырады.","My head hurts."],
+  ["ear","Ухо","Құлақ","Ear","У меня болит ухо.","Құлағым ауырады.","My ear hurts."],
+  ["tooth","Зуб","Тіс","Tooth","У меня болит зуб.","Тісім ауырады.","My tooth hurts."],
+  ["throat","Горло","Тамақ","Throat","У меня болит горло.","Тамағым ауырады.","My throat hurts."],
+  ["tummy","Живот","Іш","Tummy","У меня болит живот.","Ішім ауырады.","My tummy hurts."],
+  ["arm","Рука","Қол","Arm","У меня болит рука.","Қолым ауырады.","My arm hurts."],
+  ["leg","Нога","Аяқ","Leg","У меня болит нога.","Аяғым ауырады.","My leg hurts."]];
+const HURT_ST=[ // id, emoji, labels ru/kk/en, phrases ru(m), ru(f), kk, en
+  ["sick","🤢","Тошнит","Жүрек айну","Sick","Меня тошнит.","Меня тошнит.","Жүрегім айнып тұр.","I feel sick."],
+  ["hot","🥵","Жарко","Ыстық","Hot","Мне жарко.","Мне жарко.","Маған ыстық.","I'm hot."],
+  ["cold","🥶","Холодно","Суық","Cold","Мне холодно.","Мне холодно.","Маған суық.","I'm cold."],
+  ["tired","😴","Устал","Шаршадым","Tired","Я устал.","Я устала.","Мен шаршадым.","I'm tired."],
+  ["wc","🚽","В туалет","Дәретхана","Toilet","Я хочу в туалет.","Я хочу в туалет.","Дәретханаға барғым келеді.","I need the toilet."],
+  ["loud","🙉","Шумно","Шулы","Too loud","Слишком шумно.","Слишком шумно.","Тым шулы.","It's too loud."],
+  ["scared","😨","Страшно","Қорқамын","Scared","Мне страшно.","Мне страшно.","Маған қорқынышты.","I'm scared."],
+  ["drink","💧","Пить","Су","Thirsty","Я хочу пить.","Я хочу пить.","Су ішкім келеді.","I'm thirsty."]];
+const HURT_CALL=[["mom","👩","Мама","Анашым","Mom","Мама, иди сюда!","Анашым, келші!","Mom, come here!"],["dad","👨","Папа","Әкешім","Dad","Папа, иди сюда!","Әкешім, келші!","Dad, come here!"]];
+const hk=()=>isEN()?2:isKK()?1:0;
+function hurtPhrases(k){ const o=[]; HURT_PARTS.forEach(p=>o.push(p[4+k])); HURT_ST.forEach(x=>{ if(k===0) o.push(x[5],x[6]); else o.push(x[6+k]); }); HURT_CALL.forEach(c=>o.push(c[5+k])); o.push(["Где болит?","Қай жерің ауырады?","Where does it hurt?"][k]); return o; }
+function hurtBtnHtml(){ return `<button class="hurt-btn" id="hurtBtn"><span class="hb-i" aria-hidden="true">🩹</span><span>${L3("Где болит?","Қай жерің ауырады?","Where does it hurt?")}<small>${L3("Покажи, что болит или что ты хочешь","Не ауыратынын не не қалайтыныңды көрсет","Show what hurts or what you need")}</small></span></button>`; }
+function hurtFigSvg(){ const f=kidG()==="f", sk="#FFD7B5", sh=f?"#F06292":"#42A5F5", pa=f?"#7E57C2":"#3949AB", hair=f?"#8D5524":"#5D4037";
+  const z=(id,el)=>`<g data-z="${id}">${el}</g>`;
+  return `<ellipse cx="100" cy="292" rx="62" ry="6" fill="#000" opacity=".08"/>
+  ${z("leg",`<rect x="72" y="196" width="25" height="84" rx="11" fill="${pa}"/><rect x="103" y="196" width="25" height="84" rx="11" fill="${pa}"/><rect class="hz" x="72" y="196" width="56" height="84" rx="11" fill="transparent"/><ellipse cx="82" cy="283" rx="17" ry="8" fill="#455A64"/><ellipse cx="118" cy="283" rx="17" ry="8" fill="#455A64"/>`)}
+  ${z("arm",`<rect x="38" y="116" width="22" height="78" rx="11" fill="${sh}" transform="rotate(10 49 116)"/><rect x="140" y="116" width="22" height="78" rx="11" fill="${sh}" transform="rotate(-10 151 116)"/><circle cx="36" cy="194" r="11" fill="${sk}"/><circle cx="164" cy="194" r="11" fill="${sk}"/><g class="hz" fill="transparent"><rect x="30" y="112" width="34" height="96" rx="14"/><rect x="136" y="112" width="34" height="96" rx="14"/></g>`)}
+  <rect x="62" y="110" width="76" height="96" rx="22" fill="${sh}"/>${f?`<path d="M62 175 L54 214 H146 L138 175 Z" fill="${sh}"/>`:""}
+  ${z("tummy",`<rect x="62" y="112" width="76" height="94" rx="22" fill="transparent"/><ellipse class="hz" cx="100" cy="168" rx="30" ry="24" fill="#fff" opacity=".18"/>`)}
+  ${z("throat",`<rect x="89" y="92" width="22" height="22" rx="6" fill="${sk}"/><rect class="hz" x="86" y="92" width="28" height="24" rx="8" fill="transparent"/>`)}
+  <circle cx="100" cy="58" r="38" fill="${sk}"/>
+  ${f?`<path d="M62 60 Q60 18 100 18 Q140 18 138 60 Q130 34 100 32 Q70 34 62 60Z" fill="${hair}"/><path d="M62 52 Q54 84 64 98 Q66 74 66 58Z M138 52 Q146 84 136 98 Q134 74 134 58Z" fill="${hair}"/>`:`<path d="M63 52 Q62 20 100 20 Q138 20 137 52 Q126 36 100 36 Q74 36 63 52Z" fill="${hair}"/>`}
+  <circle cx="86" cy="56" r="4.5" fill="#37474F"/><circle cx="114" cy="56" r="4.5" fill="#37474F"/><circle cx="78" cy="70" r="6" fill="#FF8A80" opacity=".45"/><circle cx="122" cy="70" r="6" fill="#FF8A80" opacity=".45"/>
+  ${z("head",`<circle cx="100" cy="56" r="40" fill="transparent"/><path class="hz" d="M64 52 Q64 18 100 18 Q136 18 136 52 Q120 40 100 40 Q80 40 64 52Z" fill="transparent"/>`)}
+  ${z("ear",`<ellipse cx="61" cy="62" rx="8" ry="11" fill="${sk}"/><ellipse cx="139" cy="62" rx="8" ry="11" fill="${sk}"/><g class="hz" fill="transparent"><ellipse cx="60" cy="62" rx="12" ry="15"/><ellipse cx="140" cy="62" rx="12" ry="15"/></g>`)}
+  ${z("tooth",`<path d="M88 76 Q100 88 112 76 Z" fill="#C62828"/><rect x="96" y="76" width="8" height="5" rx="1" fill="#fff"/><ellipse class="hz" cx="100" cy="80" rx="16" ry="10" fill="transparent"/>`)}`; }
+function hurtSay(txt){ $("hurtSay").textContent=txt; clearTimeout(timer); sayGen++; saying=false; try{SS.cancel();}catch(e){} say(txt); }
+function hurtMark(id){ document.querySelectorAll("#hurt .on").forEach(b=>b.classList.remove("on")); document.querySelectorAll("#hurtFig .hz-on").forEach(e=>e.classList.remove("hz-on"));
+  if(!id) return; document.querySelectorAll(`#hurt [data-h="${id}"]`).forEach(b=>b.classList.add("on")); document.querySelectorAll(`#hurtFig [data-z="${id}"] .hz`).forEach(e=>e.classList.add("hz-on")); }
+function openHurt(){ const k=hk(), f=kidG()==="f";
+  $("hurtTitle").textContent=L3("Где болит?","Қай жерің ауырады?","Where does it hurt?"); $("hurtClose").textContent=L3("Назад","Артқа","Back"); $("hurtH2").textContent=L3("Что со мной?","Маған не болды?","How I feel"); { const t=document.querySelector(".gear-tip"); if(t) t.remove(); }
+  $("hurtSay").textContent=""; $("hurtSay").dataset.ph=L3("Покажи на картинке, что болит","Суреттен ауыратын жерді көрсет","Point to what hurts");
+  $("hurtFig").innerHTML=hurtFigSvg();
+  $("hurtParts").innerHTML=HURT_PARTS.map(p=>`<button data-h="${p[0]}">${esc(p[1+k])}</button>`).join("");
+  $("hurtSt").innerHTML=HURT_ST.map(x=>`<button data-h="${x[0]}"><i aria-hidden="true">${x[1]}</i>${esc(x[0]==="tired"&&k===0&&f?"Устала":x[2+k])}</button>`).join("");
+  $("hurtCall").innerHTML=HURT_CALL.map(c=>`<button data-c="${c[0]}"><i aria-hidden="true">${c[1]}</i>${esc(c[2+k])}</button>`).join("");
+  const part=id=>{ const p=HURT_PARTS.find(x=>x[0]===id); if(!p) return; sfx("tap"); hurtMark(id); hurtSay(p[4+k]); };
+  $("hurtParts").querySelectorAll("[data-h]").forEach(b=>b.onclick=()=>part(b.dataset.h));
+  $("hurtFig").querySelectorAll("[data-z]").forEach(g=>g.onclick=()=>part(g.dataset.z));
+  $("hurtSt").querySelectorAll("[data-h]").forEach(b=>b.onclick=()=>{ const x=HURT_ST.find(y=>y[0]===b.dataset.h); sfx("tap"); hurtMark(x[0]); hurtSay(k===0?(f?x[6]:x[5]):x[6+k]); });
+  $("hurtCall").querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{ const c=HURT_CALL.find(y=>y[0]===b.dataset.c); hurtMark(null); sfx("up"); hurtSay(c[5+k]); });
+  $("hurtClose").onclick=()=>{ clearTimeout(timer); sayGen++; try{SS.cancel();}catch(e){} $("hurt").hidden=true; };
+  $("hurt").hidden=false; $("hurt").scrollTop=0; }
+/* ===== 1.9.6: «Что изменилось?» — зрительная память: предметы на столе, шторка, найти изменение ===== */
+const CHG_POOL=["banana","pear","cherry","lemon","orange","carrot","mushroom","cup","spoon","plate","kettle","key","umbrella","scissors","pencil","toybear","doll","drum","bike","plane","train","ship","star","leaf","balloon","bucket","chair","shoe","cap","crown","flag","glass","bus","duck","fish","hare"];
+const CHG_COL=[["ball_red","ball_blue","ball_green","ball_yellow"],["car_red","car_blue","car_green","car_yellow"],["cube_red","cube_blue","cube_green","cube_yellow"],["book_red","book_blue","book_green","book_yellow"],["apple","apple_green","apple_yellow"]];
+const CHG_W={look:["Запомни, что на столе.","Үстелдегіні есте сақта.","Remember what's on the table."],
+  gone:["Что пропало?","Не жоғалды?","What's missing?"], new:["Что появилось?","Не пайда болды?","What's new?"], swap:["Что поменялось?","Не өзгерді?","What changed?"],
+  chip:["Запомни!","Есте сақта!","Remember!"]};
+function chgTask(){
+  const kind=(TRACKS.chg.levels[S.lvl.chg-1]||{}).kind||"gone", k=V9K(), st=S.st.chg||1, n=st+2;
+  let A=shuffle(CHG_POOL.slice()).slice(0,n), B=A.slice(), right, big=null;
+  if(kind==="swap"){ const fam=CHG_COL[Math.floor(Math.random()*CHG_COL.length)], cv=shuffle(fam.slice()); A[Math.floor(Math.random()*n)]=cv[0]; A=shuffle(A); B=A.slice();
+    const mode=Math.random()<.5?"color":"size";
+    if(mode==="color"){ const i=A.indexOf(cv[0]); B[i]=cv[1]; right=cv[1]; }
+    else { const i=Math.floor(Math.random()*n); big=i; right=A[i]; } }
+  else if(kind==="new"){ const extra=CHG_POOL.find(x=>!A.includes(x) && Math.random()<.3) || CHG_POOL.find(x=>!A.includes(x)); const pos=Math.floor(Math.random()*(n+1)); B=A.slice(); B.splice(pos,0,extra); right=extra; }
+  else { const i=Math.floor(Math.random()*n); right=A[i]; B=A.filter((_,j)=>j!==i); }
+  cur={kind:"chg", ty:"chg", wkey:"chg:"+kind, right}; clearScene(); room(false); busy=true; $("answers").innerHTML="";
+  const row=(arr,bigI)=>{ const m=arr.length, z=m<=3?210:m===4?180:m===5?160:140, gap=Math.min(z+50, 820/Math.max(m-1,1)), x0=500-gap*(m-1)/2;
+    return arr.map((id,i)=>`<g transform="translate(${x0+i*gap},${(z>180?310:330)-(i===bigI?40:0)}) scale(${i===bigI?1.5:1})">${ipic(id,z)}</g>`).join(""); };
+  const table=`<rect x="60" y="410" width="880" height="26" rx="13" fill="#8D6E63"/><rect x="110" y="436" width="22" height="120" rx="8" fill="#6D4C41"/><rect x="868" y="436" width="22" height="120" rx="8" fill="#6D4C41"/>`;
+  /* шторка закрывает только стол с предметами (внутри рамки сцены), иначе подгонка масштаба уменьшит предметы */
+  const curtain=`<g id="chgCur" style="display:none;transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);transition:transform .5s ease-in-out"><rect x="40" y="120" width="920" height="330" rx="14" fill="#C62828"/>${Array.from({length:8},(_,i)=>`<rect x="${i*112+92}" y="120" width="14" height="330" fill="#B71C1C"/>`).join("")}<rect x="40" y="120" width="920" height="26" rx="10" fill="#8E0000"/></g>`;
+  const scene=(arr,bigI)=>{ $("sBack").innerHTML=table+row(arr,bigI)+curtain; sceneFocus=[30,110,970,570]; refit(); };
+  const q=CHG_W[kind][k], ask=()=>say(q);
+  scene(A,-1); v9Card("👀","#00897B",esc(CHG_W.chip[k])); say(CHG_W.look[k]); cur.replay=()=>say(CHG_W.look[k]); cur.render=()=>{};
+  const curt=on=>{ const c=$("chgCur"); if(!c) return; if(on){ c.style.display=""; c.getBoundingClientRect(); requestAnimationFrame(()=>{ c.style.transform="scaleY(1)"; }); } else { c.style.transform="scaleY(0)"; setTimeout(()=>{ if(c.style.transform==="scaleY(0)") c.style.display="none"; },550); } };
+  const shown=on=>{ const c=$("chgCur"); if(c){ c.style.transition="none"; c.style.display=on?"":"none"; c.style.transform=on?"scaleY(1)":"scaleY(0)"; c.getBoundingClientRect(); c.style.transition="transform .5s ease-in-out"; } };
+  whenQuiet(()=>later(()=>{ curt(true);
+    later(()=>{ scene(B, kind==="swap"&&big!==null?big:-1); shown(true); requestAnimationFrame(()=>requestAnimationFrame(()=>curt(false)));
+      later(()=>{ busy=false; v9Card("❓","#00897B",esc(q)); ask(); cur.replay=ask;
+        let opts; if(kind==="gone") opts=[right, ...shuffle(B.slice()).slice(0, Math.min(B.length, nOpts(st,1,2,3)))];
+        else opts=[right, ...shuffle(B.filter(x=>x!==right)).slice(0, Math.min(B.length-1, 3))];
+        v9Pick(opts, right, miss=>{ logIt("chg","chg",q,right,!miss); say(DLG_W.good[k]); if(miss) neutral("chg"); else win("chg"); whenQuiet(miss?()=>nextTask():afterWin,900); },
+          miss=>{ say(V9W.think[k]); if(miss>=2){ curt(true); later(()=>{ scene(A,-1); shown(true); curt(false); later(()=>{ curt(true); later(()=>{ scene(B, kind==="swap"&&big!==null?big:-1); shown(true); curt(false); },600); },2200); },600); } });
+      }, 800); }, 1300); }, 5000), 300);
+}
+function chgPhrases(k){ return [CHG_W.look[k], CHG_W.gone[k], CHG_W.new[k], CHG_W.swap[k], CHG_W.chip[k]]; }
+/* ===== 1.9.6: «Настроение» → «Что можно сделать?»: сначала назвать чувство другого, потом выбрать, как поступить ===== */
+const CARE_F={sad:["😢","Грустно","Мұңды","Sad"], happy:["😊","Радостно","Қуанышты","Happy"], scared:["😨","Страшно","Қорқынышты","Scared"], hurt:["😣","Больно","Ауырады","It hurts"]};
+const CARE_A={pity:["🤗","Пожалеть","Аяу","Comfort","Не плачь, я с тобой.","Жылама, мен қасыңдамын.","Don't cry, I'm here."],
+  help:["🤝","Помочь","Көмектесу","Help","Давай я помогу!","Келші, көмектесейін!","Let me help you!"],
+  adult:["🙋","Позвать взрослого","Үлкенді шақыру","Get a grown-up","Я позову взрослого!","Қазір үлкенді шақырамын!","I'll get a grown-up!"],
+  joy:["🎉","Порадоваться вместе","Бірге қуану","Be happy together",["Ура! Я рад за тебя!","Ура! Я рада за тебя!"],"Жасасын! Сен үшін қуаныштымын!","Yay! I'm happy for you!"]};
+const CARE=[ // g (subject), feeling, action, pic, ru, kk, en
+  ["m","hurt","pity","bike","Мальчик упал с велосипеда.","Бала велосипедтен құлап қалды.","The boy fell off his bike."],
+  ["f","sad","help","toybear","Девочка потеряла мишку.","Қыз аюын жоғалтып алды.","The girl lost her teddy bear."],
+  ["m","happy","joy","ball","Другу подарили мяч.","Досыма доп сыйлады.","My friend got a new ball."],
+  ["m","scared","pity","dog","Малыш испугался собаки.","Кішкентай бала иттен қорқып қалды.","The little boy is scared of the dog."],
+  ["m","hurt","adult","scissors","Мальчик порезал палец.","Бала саусағын кесіп алды.","The boy cut his finger."],
+  ["f","happy","joy","pencil","Девочка нарисовала красивый рисунок.","Қыз әдемі сурет салды.","The girl drew a beautiful picture."],
+  ["m","sad","help","cube_red","Мальчик уронил все кубики.","Бала текшелердің бәрін құлатып алды.","The boy dropped all his blocks."],
+  ["f","scared","adult","pl_shop","Девочка потерялась в магазине.","Қыз дүкенде адасып қалды.","The girl got lost in the shop."],
+  ["f","sad","pity","car_red","У девочки сломалась машинка.","Қыздың машинасы сынып қалды.","The girl's toy car broke."]];
+const CARE_W={feel:[["Что он чувствует?","Что она чувствует?"],"Ол не сезінеді?",["How does he feel?","How does she feel?"]], what:["Что можно сделать?","Не істеуге болады?","What can you do?"]};
+const careSay=(a,k)=>{ const v=CARE_A[a][4+k]; return Array.isArray(v)?gx(v[0],v[1]):v; };
+function careTask(){ const k=V9K(), st=S.st.mood||1, x=freshPick(CARE, c=>"care:"+c[4]), G=x[0]==="f";
+  const feelQ=Array.isArray(CARE_W.feel[k])?CARE_W.feel[k][G?1:0]:CARE_W.feel[k], txt=x[4+k];
+  cur={kind:"care", ty:"mood", wkey:"care:"+x[3], right:x[1]}; clearScene(); room(false); busy=false;
+  $("sBack").innerHTML=`<g transform="translate(330,300)">${V9P(x[3],280)}</g>`+moodFace(x[1]==="hurt"?"sad":x[1],720,290,1.3,G);
+  let miss=0;
+  const step2=()=>{ busy=false; v9Card("💛","#F4511E",esc(CARE_W.what[k])); say(CARE_W.what[k]); cur.replay=()=>say(CARE_W.what[k]); miss=0;
+    const acts=[x[2], ...shuffle(Object.keys(CARE_A).filter(a=>a!==x[2])).slice(0, st>=2?3:2)];
+    dlgBtns(shuffle(acts).map(a=>[`${CARE_A[a][0]} ${esc(CARE_A[a][1+k])}`, a===x[2]?"#F4511E":"#F4511E", b=>{
+      if(a===x[2]){ busy=true; b.classList.add("right"); onRightFx(b); logIt("mood","mood",`${txt} → ${CARE_W.what[k]}`, CARE_A[a][1+k], !miss); sfx("ok"); say(careSay(a,k)); if(miss) neutral("mood"); else win("mood"); whenQuiet(miss?()=>nextTask():afterWin,900); }
+      else { miss++; b.classList.add("wrong"); anim(b,"jiggle"); sfx("err"); say(V9W.think[k]); } }])); };
+  const step1=()=>{ v9Card("❓","#F4511E",`${esc(txt)} ${esc(feelQ)}`); const q=`${txt} ${feelQ}`; say(q); cur.replay=()=>say(q);
+    const fs=[x[1], ...shuffle(Object.keys(CARE_F).filter(f=>f!==x[1])).slice(0, nOpts(st,1,2,3))];
+    dlgBtns(shuffle(fs).map(f=>[`${CARE_F[f][0]} ${esc(CARE_F[f][1+k])}`, "#FB8C00", b=>{
+      if(f===x[1]){ busy=true; b.classList.add("right"); sfx("ok"); say(CARE_F[f][1+k]); whenQuiet(()=>later(step2,300),200); }
+      else { miss++; b.classList.add("wrong"); anim(b,"jiggle"); sfx("err"); say(V9W.think[k]); } }])); };
+  cur.render=()=>{}; step1(); }
+function carePhrases(k){ const o=[CARE_W.what[k]]; CARE.forEach(x=>{ const fq=Array.isArray(CARE_W.feel[k])?CARE_W.feel[k][x[0]==="f"?1:0]:CARE_W.feel[k]; o.push(x[4+k], fq); });
+  Object.values(CARE_F).forEach(f=>o.push(f[1+k])); Object.keys(CARE_A).forEach(a=>{ const v=CARE_A[a][4+k]; Array.isArray(v)?o.push(...v):o.push(v); }); return o; }
+/* ===== 1.9.7: идеи из рабочей тетради — бежит/бегут, у него/у неё есть, длинный/короткий ===== */
+const NUM_V=[["run","бежит","бегут","runs","run"],["jump","прыгает","прыгают","jumps","jump"],["sleep","спит","спят","sleeps","sleep"],["read","читает","читают","reads","read"],["draw","рисует","рисуют","draws","draw"],["eat","ест","едят","eats","eat"],["drink","пьёт","пьют","drinks","drink"],["dance","танцует","танцуют","dances","dance"],["sing","поёт","поют","sings","sing"]];
+const NUM_S={m:["Мальчик","The boy"],f:["Девочка","The girl"],p:["Дети","The kids"]}, NUM_Q={m:["Что делает мальчик?","What does the boy do?"],f:["Что делает девочка?","What does the girl do?"],p:["Что делают дети?","What do the kids do?"]};
+function numTask(){ const e=V9K()===2?1:0, v=freshPick(NUM_V, x=>"num:"+x[0]), who=["m","f","p","p"][Math.floor(Math.random()*4)];
+  const sg=e?v[3]:v[1], pl=e?v[4]:v[2], right=who==="p"?pl:sg, subj=NUM_S[who][e];
+  cur={kind:"act", wkey:"num:"+(who==="p"?"pl":"sg")}; clearScene(); room(false);
+  $("sBack").innerHTML= who==="p" ? `<g transform="translate(320,300)">${ipic("act_"+v[0],320)}</g><g transform="translate(680,300)">${ipic("actg_"+v[0],320)}</g>` : `<g transform="translate(500,300)">${ipic((who==="f"?"actg_":"act_")+v[0],360)}</g>`;
+  present({ty:"act", label:`${subj} ${right}`, html:`<span>${esc(subj)}</span><span class="blank">?</span>`, speech:NUM_Q[who][e], right, cls:"plain", okSay:`${subj} ${right}.`, opts:[sg,pl]}); }
+const HAS_B=[["sk_boy_book","книга","a book"],["sk_boy_guitar","гитара","a guitar"],["sk_boy_kite","воздушный змей","a kite"],["sk_boy_kitten","котёнок","a kitten"]];
+const HAS_G=[["sk_girl_flowers","цветы","flowers"],["sk_girl_puppy","щенок","a puppy"],["sk_girl_teddy","мишка","a teddy bear"],["sk_girl_umbrella","зонтик","an umbrella"]];
+const HAS_W={who:["У кого","Who has"]};
+const hasSent=(g,x,e)=>e? `${g==="f"?"She":"He"} has ${x[2]}.` : `У ${g==="f"?"неё":"него"} есть ${x[1]}.`;
+const hasQ=(x,e)=>e? `Who has ${x[2].replace(/^an? /,"the ")}?` : `У кого есть ${x[1]}?`;
+function hasTask(){ const e=V9K()===2?1:0, b=HAS_B[Math.floor(Math.random()*4)], g=HAS_G[Math.floor(Math.random()*4)], askF=Math.random()<.5, x=askF?g:b, gg=askF?"f":"m";
+  const right=hasSent(gg,x,e), wrong=hasSent(gg==="f"?"m":"f",x,e);
+  cur={kind:"mine", wkey:"has:"+gg}; clearScene(); room(false);
+  const L=Math.random()<.5; $("sBack").innerHTML=`<g transform="translate(${L?300:700},300)">${ipic(b[0],380)}</g><g transform="translate(${L?700:300},300)">${ipic(g[0],380)}</g>`;
+  present({ty:"mine", label:right, html:`<span>${esc(hasQ(x,e))}</span>`, speech:hasQ(x,e), right, cls:"plain", okSay:right, opts:[right,wrong]}); }
+/* длинный — короткий: предметы рисуются кодом, длина видна сразу */
+const LEN_IT=[["pencil","m","карандаш","қарындаш","pencil"],["train","m","поезд","пойыз","train"],["ribbon","f","лента","лента","ribbon"],["scarf","m","шарф","мойынорағыш","scarf"]];
+function lenArt(id, f, z){ const W=z*.94*f, x0=-z*.47, h=z*.15;
+  if(id==="pencil") return `<rect x="${x0+h*.6}" y="${-h/2}" width="${W-h*1.6}" height="${h}" fill="#FFC107" stroke="#E65100" stroke-width="2"/><rect x="${x0}" y="${-h/2}" width="${h*.6}" height="${h}" rx="3" fill="#F48FB1"/><path d="M${x0+W-h} ${-h/2} L${x0+W} 0 L${x0+W-h} ${h/2}Z" fill="#FFE0B2" stroke="#E65100" stroke-width="2"/><path d="M${x0+W-h*.35} ${-h*.17} L${x0+W} 0 L${x0+W-h*.35} ${h*.17}Z" fill="#37474F"/>`;
+  if(id==="train"){ const n=f>.8?4:1, cw=z*.17, g=z*.02; let o=`<rect x="${x0}" y="${-h*1.1}" width="${cw*1.2}" height="${h*1.8}" rx="5" fill="#E53935"/><rect x="${x0+cw*.15}" y="${-h*1.6}" width="${cw*.35}" height="${h*.6}" fill="#B71C1C"/>`;
+    for(let i=0;i<n;i++){ const x=x0+cw*1.2+g+(cw+g)*i; o+=`<rect x="${x}" y="${-h*.9}" width="${cw}" height="${h*1.6}" rx="4" fill="${["#1E88E5","#43A047","#FB8C00","#8E24AA"][i]}"/>`; }
+    const tot=cw*1.2+(cw+g)*n; for(let i=0;i<=n;i++){ const cx=x0+cw*.6+(cw+g)*i; o+=`<circle cx="${Math.min(cx,x0+tot-6)}" cy="${h*.8}" r="${h*.32}" fill="#37474F"/>`; } return o; }
+  if(id==="ribbon"){ let d=`M${x0} 0`; const n=Math.max(2,Math.round(8*f)), st=W/n; for(let i=0;i<n;i++) d+=` q${st/2} ${i%2?h:-h} ${st} 0`; return `<path d="${d}" fill="none" stroke="#EC407A" stroke-width="${h*.7}" stroke-linecap="round"/>`; }
+  /* scarf */ let o=`<rect x="${x0}" y="${-h*.6}" width="${W}" height="${h*1.2}" rx="4" fill="#26A69A"/>`; for(let x=x0+h; x<x0+W-h*.5; x+=h*1.4) o+=`<rect x="${x}" y="${-h*.6}" width="${h*.5}" height="${h*1.2}" fill="#FFEB3B"/>`;
+  for(let i=0;i<4;i++) o+=`<line x1="${x0+W}" y1="${-h*.45+i*h*.3}" x2="${x0+W+h*.5}" y2="${-h*.45+i*h*.3}" stroke="#26A69A" stroke-width="3"/>`; return o; }
+LEN_IT.forEach(it=>{ V9ART["len_"+it[0]+"_L"]=z=>lenArt(it[0],1,z); V9ART["len_"+it[0]+"_S"]=z=>lenArt(it[0],.42,z); });
+const LEN_A={L:{m:"длинный",f:"длинная",kk:"ұзын",en:"long"}, S:{m:"короткий",f:"короткая",kk:"қысқа",en:"short"}};
+const lenPhrase=(it,w,k)=>k===2?`the ${LEN_A[w].en} ${it[4]}`:k===1?`${LEN_A[w].kk} ${it[3]}`:`${LEN_A[w][it[1]]} ${it[2]}`;
+const lenQ=(it,w,k)=>{ const p=lenPhrase(it,w,k); return k===2?`Where is ${p}?`:k===1?`${p[0].toUpperCase()+p.slice(1)} қайда?`:`Где ${p}?`; };
+const lenOk=(it,w,k)=>{ const p=lenPhrase(it,w,k); return (p[0].toUpperCase()+p.slice(1))+"."; };
+function lenTask(){ const k=V9K(), st=S.st.kakoy||1, it=freshPick(LEN_IT, x=>"len:"+x[0]), w=Math.random()<.5?"L":"S", q=lenQ(it,w,k);
+  cur={kind:"kakoy", ty:"kakoy", wkey:"len:"+w, right:"@len_"+it[0]+"_"+w}; clearScene(); room(false);
+  $("sBack").innerHTML=`<g transform="translate(500,150) scale(6)">${lenArt(it[0],1,116)}</g><g transform="translate(500,470) scale(6)">${lenArt(it[0],.42,116)}</g>`;
+  v9Card("📏","#C62828",esc(q)); say(q); cur.replay=()=>say(q); cur.render=()=>{};
+  let opts=["@len_"+it[0]+"_L","@len_"+it[0]+"_S"];
+  v9Pick(opts, "@len_"+it[0]+"_"+w, miss=>{ logIt("kakoy","kakoy",q,lenPhrase(it,w,k),!miss); say(lenOk(it,w,k)); if(miss) neutral("kakoy"); else win("kakoy"); whenQuiet(miss?()=>nextTask():afterWin,900); }, ()=>say(V9W.think[k])); }
+function v197Phrases(k){ const o=[]; if(k!==1){ const e=k===2?1:0; NUM_V.forEach(v=>{ ["m","f","p"].forEach(w=>{ const r=w==="p"?(e?v[4]:v[2]):(e?v[3]:v[1]); o.push(`${NUM_S[w][e]} ${r}.`); }); o.push((e?v[3]:v[1])+".", (e?v[4]:v[2])+"."); }); Object.values(NUM_Q).forEach(q=>o.push(q[e]));
+    [...HAS_B.map(x=>["m",x]),...HAS_G.map(x=>["f",x])].forEach(([g,x])=>{ o.push(hasSent("m",x,e), hasSent("f",x,e), hasQ(x,e)); }); }
+  LEN_IT.forEach(it=>["L","S"].forEach(w=>o.push(lenQ(it,w,k), lenOk(it,w,k)))); return o; }
+function v19Phrases(k){ return [...blowPhrases(k), ...zvukPhrases(k), ...talePhrases(k), ...hurtPhrases(k), ...chgPhrases(k), ...carePhrases(k), ...esPhrases(k), ...v197Phrases(k)]; }
 
 window.__alan = {KZ, kkStage3Phrases, diag, dlgPhrases, linePhrases, openParent:()=>{ openParent(); setPTab("game"); }, passData, renderPassBox, MYP:()=>MY, myPut, myCards, pracPhrases, prizePhrases, planPhrases, PLAN_LIB, PRIZES, renderStars, getVlog:()=>VLOG, getS:()=>S, enAllPhrases, EN_TRACKS, applyLang, openKidSetup, goHome, launch, showUpsell:()=>showUpsell(), setMode:m=>{mode=m;}, showLevelUp, levelUpDue, readiness, mainType, lessonPhrases, lessonNext, lessonBuild, lessonCur, lessonGo, lessonCount, TRACE_SHAPES,  LETTER_STROKES, LETTER_SAY, letterWord, DOT_SHAPES, RU_ABC, PCOL, COLOR_PICS, FIX_PICS, FIX_MISS, kkAllPhrases, KK_DNG, KK_SEQ, KK_NAME, KK_NEEDQ, KK_PROD, KK_DEPTS, KK_PLACE, KK_WHO, KK_LIFE, KK_TRACKS, openParent, reportData, makeReportPdf, DNG, LS_PL, LS_SEQ, LS_NEED, LS_NAME, LS_PROD, LS_DEPTS, LS_PLACE, LS_WHO, LS_LIFE, v4Match, PLACES, OBJ, CITEMS, COLORS, ODD_PICS, DAY_ITEMS, realTank, emo, getCur:()=>cur, say:t=>say(t), sayParts:t=>splitSay(t).parts.map(voiceText), kidName:()=>kidName(), openParent:()=>openParent(), rewardEvery:()=>rewardEvery(), afterWin:()=>afterWin(), run, STORY3, showSurprise:(n)=>showSurprise(n||(()=>{})), openFinds, FINDS, showReward:()=>showReward(), TRACKS, S, makeActScene, STORIES, FRAMES, OBJS, DAY_ITEMS, start, nextTask};
 /* ===== Web version for speech therapists: access by code (hashes in web-codes.txt; remove a line to revoke) ===== */
 const APPSTORE_URL="https://apps.apple.com/app/id6832155048";
-/* WEB_OPEN=true — веб-версия открыта всем (пока Android нет в Google Play). Когда ALAN выйдет в Google Play — поставить false, и снова будет вход только по коду. */
+/* WEB_OPEN=true — веб-версия открыта всем на Android и компьютере (пока Android нет в Google Play). На iPhone/iPad — только бесплатные игры, полная версия в App Store (или по коду специалиста).
+   Когда ALAN выйдет в Google Play — поставить false, и снова будет вход только по коду. */
 const WEB_OPEN=true;
-if(!IS_NATIVE && WEB_OPEN){ S.full=true; S.need=0; save(); S.webOpen=true; }
-if(!IS_NATIVE && !WEB_OPEN){
-  if(S.webOpen){ S.webOpen=false; S.full=false; save(); }
+if(!IS_NATIVE){
   const KEY="alan-web-code";
   const sha=t=>crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)).then(b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join(""));
   const norm=t=>String(t||"").trim().toUpperCase().replace(/\s+/g,"");
@@ -9255,8 +9757,10 @@ if(!IS_NATIVE && !WEB_OPEN){
   /* the server counts devices per code (max 5); if it can't be reached, let the person in */
   const devOk=h=>fetch(`https://alan-tts.islam-safarov.workers.dev/web/check?c=${h}&d=${dev}`,{cache:"no-store"}).then(r=>r.json()).then(j=>j.ok!==false).catch(()=>true);
   const LIMIT_MSG="Этот код уже используется на максимальном числе устройств. Обратитесь к тому, кто дал вам код.";
-  const ok=()=>{ S.full=true; S.need=0; save(); const g=document.getElementById("webGate"); if(g) g.remove(); };
-  const lock=()=>{ S.full=false; save(); showGate(); };
+  const OPEN_HERE = WEB_OPEN && !WEB_IOS; /* без кода — только там, где всё открыто */
+  const ok=()=>{ S.full=true; S.need=0; save(); const g=document.getElementById("webGate"); if(g) g.remove(); try{ renderHome(); if(!$("parent").hidden) renderParent(); }catch(e){} };
+  const lock=()=>{ S.full=false; save(); if(!WEB_OPEN) showGate(); };
+  let gateClosable=false;
   const showGate=(msg)=>{ let g=document.getElementById("webGate");
     if(!g){ g=document.createElement("div"); g.id="webGate"; g.style.cssText="position:fixed;inset:0;z-index:9999;background:#EAF4FF;display:flex;align-items:center;justify-content:center;padding:20px;font-family:inherit"; document.body.appendChild(g); }
     g.innerHTML=`<div style="background:#fff;border-radius:20px;padding:24px;max-width:380px;width:100%;box-shadow:0 8px 30px rgba(0,0,0,.08)">
@@ -9265,21 +9769,30 @@ if(!IS_NATIVE && !WEB_OPEN){
       <input id="webCode" autocomplete="off" autocapitalize="characters" placeholder="Код доступа" style="width:100%;box-sizing:border-box;font-size:18px;padding:12px;border:1px solid #cbd5e1;border-radius:12px">
       <button id="webGo" class="primary" style="width:100%;margin-top:12px;padding:12px;font-size:17px">Войти</button>
       <p id="webMsg" style="color:#c62828;min-height:20px;margin:10px 0 0;font-size:14px">${msg||""}</p>
-      <p style="margin:8px 0 0;font-size:13px;color:#777">Для домашних занятий — <a href="${APPSTORE_URL}" target="_blank" rel="noopener">приложение ALAN в App Store</a>.</p></div>`;
+      <p style="margin:8px 0 0;font-size:13px;color:#777">Для домашних занятий — <a href="${APPSTORE_URL}" target="_blank" rel="noopener">приложение ALAN в App Store</a>.</p>${gateClosable?`<button id="webClose" style="width:100%;margin-top:10px;padding:10px;font-size:16px;border-radius:12px;border:2px solid #cbd5e1;background:#fff">Закрыть</button>`:""}</div>`;
+    if(gateClosable) document.getElementById("webClose").onclick=()=>g.remove();
     const go=()=>{ const c=norm(document.getElementById("webCode").value); if(!c) return;
       Promise.all([sha(c), loadList()]).then(([h,list])=>{ if(list.includes(h)){ devOk(h).then(good=>{ if(!good){ document.getElementById("webMsg").textContent=LIMIT_MSG; return; } try{localStorage.setItem(KEY,c);}catch(e){} ok(); }); } else document.getElementById("webMsg").textContent="Код не подошёл. Проверьте и попробуйте ещё раз."; })
         .catch(()=>{ document.getElementById("webMsg").textContent="Нет связи с сервером. Попробуйте позже."; }); };
     document.getElementById("webGo").onclick=go; document.getElementById("webCode").onkeydown=e=>{ if(e.key==="Enter") go(); };
   };
+  window.__webCode=()=>{ gateClosable=true; showGate(); };
   let saved=""; try{ saved=localStorage.getItem(KEY)||""; }catch(e){}
-  if(!saved) showGate();
-  else Promise.all([sha(saved), loadList()]).then(([h,list])=>{ if(list.includes(h)) devOk(h).then(good=>{ if(good) ok(); else { try{localStorage.removeItem(KEY);}catch(e){} S.full=false; save(); showGate(LIMIT_MSG); } }); else { try{localStorage.removeItem(KEY);}catch(e){} lock(); } }).catch(()=>{ if(S.full) return; showGate(); });
+  if(OPEN_HERE){ S.full=true; S.need=0; save(); S.webOpen=true; }
+  else if(S.webOpen){ S.webOpen=false; S.full=false; save(); try{ renderHome(); }catch(e){} } /* раньше было открыто всем — на iPhone/iPad снова бесплатная версия */
+  if(OPEN_HERE){}
+  else if(!saved){ if(!WEB_OPEN) showGate(); }
+  else Promise.all([sha(saved), loadList()]).then(([h,list])=>{ if(list.includes(h)) devOk(h).then(good=>{ if(good) ok(); else { try{localStorage.removeItem(KEY);}catch(e){} S.full=false; save(); showGate(LIMIT_MSG); } }); else { try{localStorage.removeItem(KEY);}catch(e){} lock(); } }).catch(()=>{ if(S.full||WEB_OPEN) return; showGate(); });
+  webHit("new"); webHit("open");
+  if(WEB_IOS || !WEB_OPEN){
   const foot=document.createElement("a"); foot.href=APPSTORE_URL; foot.target="_blank"; foot.rel="noopener"; foot.textContent=isEN()?"For practice at home — ALAN on the App Store":"Для домашних занятий — ALAN в App Store";
   foot.style.cssText="position:fixed;left:50%;bottom:6px;transform:translateX(-50%);font-size:12px;color:#456;opacity:.75;z-index:50;text-decoration:none;background:rgba(255,255,255,.7);padding:3px 10px;border-radius:10px";
   document.body.appendChild(foot);
-  const play=$("play"), sync=()=>{ foot.style.display = (play && !play.hidden) || !$("parent").hidden ? "none" : ""; };
+  const play=$("play"), sync=()=>{ foot.style.display = (play && !play.hidden) || !$("parent").hidden || !$("lvlup").hidden ? "none" : ""; };
+  new MutationObserver(sync).observe($("lvlup"),{attributes:true, attributeFilter:["hidden"]});
   if(play) new MutationObserver(sync).observe(play,{attributes:true, attributeFilter:["hidden"]});
   new MutationObserver(sync).observe($("parent"),{attributes:true, attributeFilter:["hidden"]}); sync();
+  foot.addEventListener("click",()=>webHit("store")); }
 }
 
 })();
